@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2121100868879790218",
+    "created_at": "2026-11-13T07:53:31.000Z",
+    "display_text_range": [
+      42,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:53:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121149445786284163"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2097200075185459200",
+          "start": 0,
+          "username": "chingmiao_2006"
+        },
+        {
+          "end": 31,
+          "id": "2077698986593730560",
+          "start": 16,
+          "username": "omgnowihadfish"
+        },
+        {
+          "end": 41,
+          "id": "1220723474462924803",
+          "start": 32,
+          "username": "Xier0405"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121149445786284163",
+    "in_reply_to_user_id": "2097200075185459200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121100868879790218",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chingmiao_2006 @omgnowihadfish @Xier0405 為什麼咱是雜魚！！！（哈氣"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121100862051487744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-p_vdakAASvvv.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2121100868879790218",
+        "created_at": "2026-11-13T07:53:31.000Z",
+        "display_text_range": [
+          42,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:53:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121149445786284163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2097200075185459200",
+              "start": 0,
+              "username": "chingmiao_2006"
+            },
+            {
+              "end": 31,
+              "id": "2077698986593730560",
+              "start": 16,
+              "username": "omgnowihadfish"
+            },
+            {
+              "end": 41,
+              "id": "1220723474462924803",
+              "start": 32,
+              "username": "Xier0405"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121149445786284163",
+        "in_reply_to_user_id": "2097200075185459200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121100868879790218",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chingmiao_2006 @omgnowihadfish @Xier0405 為什麼咱是雜魚！！！（哈氣"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121100862051487744"
+          ]
+        },
+        "author_id": "2097200075185459200",
+        "conversation_id": "2121100868879790218",
+        "created_at": "2026-11-13T04:40:29.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:40:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121100868879790218"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "2077698986593730560",
+              "start": 24,
+              "username": "omgnowihadfish"
+            },
+            {
+              "end": 54,
+              "id": "1220723474462924803",
+              "start": 45,
+              "username": "Xier0405"
+            },
+            {
+              "end": 78,
+              "id": "1898849785559580672",
+              "start": 63,
+              "username": "Sakura_RinSaki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9985383rPs",
+              "end": 106,
+              "expanded_url": "https://x.com/chingmiao_2006/status/2121100868879790218/photo/1",
+              "media_key": "3_2121100862051487744",
+              "start": 83,
+              "url": "https://t.co/9985383rPs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121100868879790218",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121100862051487744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 140,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "My X circle!\n\n我最常聊的人：\n🥇 @omgnowihadfish：67\n🥈 @Xier0405：希爾爾希爾\n🥉 @Sakura_RinSaki：雜魚！ https://t.co/9985383rPs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2121149445786284163",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3213,
+          "following_count": 148,
+          "like_count": 7155,
+          "listed_count": 11,
+          "media_count": 336,
+          "tweet_count": 5714
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T05:49:30.000Z",
+        "description": "來自台中的木桶飯 沒其他的了\n可能是個前1.2萬粉的推主\n♡⁠：@Tsukishiro_yaku",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 32,
+                "username": "Tsukishiro_yaku"
+              }
+            ]
+          }
+        },
+        "id": "2097200075185459200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121143051930513530",
+        "name": "青日午言🍥",
+        "pinned_tweet_id": "2106943576517251161",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097200075185459200/1790068692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102326449848164352/iovDqbma_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 32,
+          "like_count": 2053,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 344
+        },
+        "url": "",
+        "username": "chingmiao_2006",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T10:17:42.000Z",
+        "description": "16歲/來自台灣/🏳️‍⚧️跨性別者\n🥹\n喜歡的遊戲minecraft/undertale/deltarune/oneshot/ultrakill/fnf/hollowknight",
+        "id": "2077698986593730560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121102981810856199",
+        "name": "黃瓜🏳️‍⚧️",
+        "pinned_tweet_id": "2116066976930119829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077698986593730560/1786688780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078467275045457920/C8_xhhEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 919,
+          "following_count": 879,
+          "like_count": 2889,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 675
+        },
+        "url": "",
+        "username": "omgnowihadfish",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-24T15:02:23.000Z",
+        "description": "我是希爾，是一只可愛妹子  ｡:.ﾟヽ(*´∀`)ﾉﾟ.:｡ 最近比較喜歡研究mcu的東西~~\n音遊ᴿʰʸᵗʰᵐ🎵🕹️|科技愛好者ᵀᵉᶜʰ💻|裙裝ᴰʳᵉˢˢ 👗|跨女ᵀʳᵃⁿˢʷᵒᵐᵃⁿ 🏳️‍⚧️",
+        "id": "1220723474462924803",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121079501077795064",
+        "name": "希爾",
+        "pinned_tweet_id": "2038270151410462919",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1220723474462924803/1748701748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118539250352128/k0eWsg4J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 871,
+          "following_count": 451,
+          "like_count": 8199,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 544
+        },
+        "url": "",
+        "username": "Xier0405",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134175045157376000"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133848259336757286",
+    "created_at": "2026-12-19T06:32:39.000Z",
+    "display_text_range": [
+      17,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T07:32:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134175058138677264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1504214412038934529",
+          "start": 0,
+          "username": "Unknow_Body0607"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OdNnuZ7YA5",
+          "end": 57,
+          "expanded_url": "https://x.com/Sakura_RinSaki/status/2134175058138677264/photo/1",
+          "media_key": "3_2134175045157376000",
+          "start": 34,
+          "url": "https://t.co/OdNnuZ7YA5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134175058138677264",
+    "in_reply_to_user_id": "1504214412038934529",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2134175045157376000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133848259336757286",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Unknow_Body0607 咱也準備要去體檢了... 好可怕 https://t.co/OdNnuZ7YA5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3060,
+        "media_key": "3_2134175045157376000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ4c5W8b0AAWPkd.jpg",
+        "width": 4080
+      },
+      {
+        "height": 1720,
+        "media_key": "3_2133848249136209920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZzzrU5aYAASX0L.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1720,
+        "media_key": "3_2133848249140420609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZzzrU6aoAEswhv.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134175045157376000"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133848259336757286",
+        "created_at": "2026-12-19T06:32:39.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T07:32:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134175058138677264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1504214412038934529",
+              "start": 0,
+              "username": "Unknow_Body0607"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OdNnuZ7YA5",
+              "end": 57,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2134175058138677264/photo/1",
+              "media_key": "3_2134175045157376000",
+              "start": 34,
+              "url": "https://t.co/OdNnuZ7YA5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134175058138677264",
+        "in_reply_to_user_id": "1504214412038934529",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134175045157376000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133848259336757286",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Unknow_Body0607 咱也準備要去體檢了... 好可怕 https://t.co/OdNnuZ7YA5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133848249136209920",
+            "3_2133848249140420609"
+          ]
+        },
+        "author_id": "1504214412038934529",
+        "conversation_id": "2133848259336757286",
+        "created_at": "2026-12-18T08:54:04.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T09:54:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133848259336757286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XnetfQTKUa",
+              "end": 176,
+              "expanded_url": "https://x.com/Unknow_Body0607/status/2133848259336757286/photo/1",
+              "media_key": "3_2133848249136209920",
+              "start": 153,
+              "url": "https://t.co/XnetfQTKUa"
+            },
+            {
+              "display_url": "pic.x.com/XnetfQTKUa",
+              "end": 176,
+              "expanded_url": "https://x.com/Unknow_Body0607/status/2133848259336757286/photo/2",
+              "media_key": "3_2133848249140420609",
+              "start": 153,
+              "url": "https://t.co/XnetfQTKUa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133848259336757286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133848249136209920"
+          },
+          {
+            "media_key": "3_2133848249140420609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "牛逼\n真他媽牛逼\n梅毒 10/1 才確診打第一針，治療連六個月都沒滿，10/23 就直接給我判常備役？\n你們國軍到底他媽的是有多缺人？缺到有病也要拉進去當壯丁？\n\n時間線看清楚\n9/24 感染科複檢\n10/1 確診梅毒、打第一針\n10/23 徵兵檢查會審認常備役\n11/27 申請變更體位複檢\n12/14 市公所回函：不准複檢，病歷跟血清報告還直接退回來。\n意思就是要你自己看著辦\n\n不准的理由更是笑死\n縣府說我附的資料都是 10/23 以前就有的，不算新事證\n對啊，10/1 確診的資料 10/23 就有了，你們當時裝沒看到判常備役，現在反過來說資料太舊不算數？\n花蓮縣政府兵役科、花蓮市公所兵役課\n我想好好的請問一下，這邏輯他媽的是誰教的？\n\n我再說一次，我不是在逃兵，我是要你們依法辦事。\n治療沒滿六個月就該是體位未定，等治好再判。\n先亂判，再拿程序擋複檢，這叫什麼？\n花蓮縣政府兵役科、市公所兵役課，出來回答啊，別只會發函退件"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 33164,
+          "like_count": 132,
+          "quote_count": 3,
+          "reply_count": 31,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "牛逼\n真他媽牛逼\n梅毒 10/1 才確診打第一針，治療連六個月都沒滿，10/23 就直接給我判常備役？\n你們國軍到底他媽的是有多缺人？缺到有病也要拉進去當壯丁？\n\n時間線看清楚\n9/24 感染科複檢\n10/1 確診梅毒、打第一針\n10/23 徵兵檢查會審認常備役\n11/27 申請變更體位複檢\n12/14 https://t.co/XnetfQTKUa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨\n小黑暗 @moon_sakiki丨\ntg:SukuMurong丨\nVRC: 吸血喵絨絨丨\n家豬： @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 85,
+                "start": 70,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 115,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 92,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2134175058138677264",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134104675691683840/mEuLZRa2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4222,
+          "following_count": 160,
+          "like_count": 7578,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6181
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-16T21:54:07.000Z",
+        "description": "老公 @zza2ku | 女兒 @Box3_ji3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 3,
+                "username": "zza2ku"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Box3_ji3"
+              }
+            ]
+          }
+        },
+        "id": "1504214412038934529",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2134139898882044291",
+        "name": "幻🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504214412038934529/1796818928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130639084079177728/oKQY1-Ud_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 176,
+          "like_count": 1744,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 429
+        },
+        "url": "",
+        "username": "Unknow_Body0607",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

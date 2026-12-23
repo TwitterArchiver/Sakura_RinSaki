@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2130213937618756048",
+    "created_at": "2026-12-08T20:23:56.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T21:23:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130397990410162355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "754731084693196800",
+          "start": 0,
+          "username": "jsp_ch102"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130397990410162355",
+    "in_reply_to_user_id": "754731084693196800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130213937618756048",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jsp_ch102 吃掉！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3060,
+        "media_key": "3_2130213870962917376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAKOrJawAAa_XW.jpg",
+        "width": 4080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2130213937618756048",
+        "created_at": "2026-12-08T20:23:56.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:23:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130397990410162355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "754731084693196800",
+              "start": 0,
+              "username": "jsp_ch102"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130397990410162355",
+        "in_reply_to_user_id": "754731084693196800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130213937618756048",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jsp_ch102 吃掉！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130213870962917376"
+          ]
+        },
+        "author_id": "754731084693196800",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2130213937618756048",
+        "created_at": "2026-12-08T08:12:34.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T09:12:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130213937618756048"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M05LMDrWYW",
+              "end": 36,
+              "expanded_url": "https://x.com/jsp_ch102/status/2130213937618756048/photo/1",
+              "media_key": "3_2130213870962917376",
+              "start": 13,
+              "url": "https://t.co/M05LMDrWYW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130213937618756048",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130213870962917376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 403,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一份處方簽\n📍やよい軒 https://t.co/M05LMDrWYW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2130397990410162355",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4101,
+          "following_count": 158,
+          "like_count": 7381,
+          "listed_count": 11,
+          "media_count": 366,
+          "tweet_count": 6039
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-17T17:34:47.000Z",
+        "description": "￤ 天 a.k.a. 羽鳥誠\n￤ ✦ ᴠʀᴄ：დTian~〞\n￤ ᴍᴜꜱɪᴄ / ᴅᴇʟɪᴄᴀᴄʏ / ᴊᴏᴜʀɴᴇʏ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/zh-tw/jspch102",
+                "end": 23,
+                "expanded_url": "https://lit.link/zh-tw/jspch102",
+                "start": 0,
+                "url": "https://t.co/kD1mRnFzDR"
+              }
+            ]
+          }
+        },
+        "id": "754731084693196800",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2130324891505463296",
+        "name": "羽鳥誠 დTian~〞",
+        "pinned_tweet_id": "1368164924271194117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/754731084693196800/1757568761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035998298801377280/e57iWS9H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1438,
+          "following_count": 5722,
+          "like_count": 102492,
+          "listed_count": 2,
+          "media_count": 1946,
+          "tweet_count": 10764
+        },
+        "url": "https://t.co/kD1mRnFzDR",
+        "username": "jsp_ch102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

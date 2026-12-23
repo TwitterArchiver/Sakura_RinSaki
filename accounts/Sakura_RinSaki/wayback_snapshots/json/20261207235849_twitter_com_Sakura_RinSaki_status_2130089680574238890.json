@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2129817791075430530",
+    "created_at": "2026-12-07T23:58:49.000Z",
+    "display_text_range": [
+      28,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T00:58:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130089680574238890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1377114572843184139",
+          "start": 0,
+          "username": "SONY846995"
+        },
+        {
+          "end": 27,
+          "id": "1799428604667035648",
+          "start": 12,
+          "username": "tangculiji660x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130089680574238890",
+    "in_reply_to_user_id": "1377114572843184139",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129984792620118207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SONY846995 @tangculiji660x 蘇喵~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2129817791075430530",
+        "created_at": "2026-12-07T23:58:49.000Z",
+        "display_text_range": [
+          28,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T00:58:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130089680574238890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1377114572843184139",
+              "start": 0,
+              "username": "SONY846995"
+            },
+            {
+              "end": 27,
+              "id": "1799428604667035648",
+              "start": 12,
+              "username": "tangculiji660x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130089680574238890",
+        "in_reply_to_user_id": "1377114572843184139",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129984792620118207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SONY846995 @tangculiji660x 蘇喵~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1377114572843184139",
+        "conversation_id": "2129817791075430530",
+        "created_at": "2026-12-07T17:02:02.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:02:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129984792620118207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1799428604667035648",
+              "start": 0,
+              "username": "tangculiji660x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129984792620118207",
+        "in_reply_to_user_id": "1799428604667035648",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 211,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129817791075430530",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tangculiji660x ？？？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2130089680574238890",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4103,
+          "following_count": 157,
+          "like_count": 7340,
+          "listed_count": 11,
+          "media_count": 365,
+          "tweet_count": 6014
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-31T04:24:45.000Z",
+        "description": "日更帳 / 分享日常 廢文多請注意\n僅約日常出來玩  喜歡請關注我🥺\n座標台中🔪 /  歡迎找我打 #戰艦世界\n\n互fo私信\n\n#廢文 #日常帳",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 50,
+                "tag": "戰艦世界"
+              },
+              {
+                "end": 67,
+                "start": 64,
+                "tag": "廢文"
+              },
+              {
+                "end": 72,
+                "start": 68,
+                "tag": "日常帳"
+              }
+            ]
+          }
+        },
+        "id": "1377114572843184139",
+        "is_identity_verified": false,
+        "location": "台中市, 台灣",
+        "most_recent_tweet_id": "2130059467257675820",
+        "name": "SONY 好餓喵🐾🍨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1377114572843184139/1633020573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076347776183767040/B80YQAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1973,
+          "following_count": 254,
+          "like_count": 1723,
+          "listed_count": 0,
+          "media_count": 441,
+          "tweet_count": 2291
+        },
+        "url": "",
+        "username": "SONY846995",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-08T13:10:03.000Z",
+        "description": "用 AI 做内容、搞副业、赚第一桶金 💰 每天分享实测好用的 AI 工具和变现玩法 | 普通人也能上手 | 少走弯路",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ai.whitemeow.top",
+                "end": 23,
+                "expanded_url": "https://ai.whitemeow.top/",
+                "start": 0,
+                "url": "https://t.co/ZIGFkeoMWA"
+              }
+            ]
+          }
+        },
+        "id": "1799428604667035648",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2129932372800110893",
+        "name": "tangculiji",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799428604667035648/1794233827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799428765682180096/ba0j3eOJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6919,
+          "following_count": 3043,
+          "like_count": 1679,
+          "listed_count": 16,
+          "media_count": 3,
+          "tweet_count": 703
+        },
+        "url": "https://t.co/ZIGFkeoMWA",
+        "username": "tangculiji660x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

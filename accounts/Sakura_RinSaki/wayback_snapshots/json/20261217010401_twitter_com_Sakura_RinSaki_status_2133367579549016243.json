@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133367579549016243",
+    "created_at": "2026-12-17T01:04:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T02:04:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133367579549016243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1605167692125802496",
+          "start": 3,
+          "username": "sillymeowy_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133367579549016243",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 746
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133219824507478036",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sillymeowy_: Friendships are so stressful if you live in constant fear that the person you like might throw you away at any moment beca…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133367579549016243",
+        "created_at": "2026-12-17T01:04:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:04:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133367579549016243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1605167692125802496",
+              "start": 3,
+              "username": "sillymeowy_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133367579549016243",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 746
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133219824507478036",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sillymeowy_: Friendships are so stressful if you live in constant fear that the person you like might throw you away at any moment beca…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1605167692125802496",
+        "conversation_id": "2133219824507478036",
+        "created_at": "2026-12-16T15:16:54.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:16:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133219824507478036"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133219824507478036",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 260,
+          "impression_count": 26516,
+          "like_count": 2442,
+          "quote_count": 73,
+          "reply_count": 24,
+          "retweet_count": 746
+        },
+        "reply_settings": "everyone",
+        "text": "Friendships are so stressful if you live in constant fear that the person you like might throw you away at any moment because you're not good enough. And reassurance doesn't even help much because what if they're lying. What if they secretly hate me and wish they never met me"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2133367579549016243",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4208,
+          "following_count": 160,
+          "like_count": 7498,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6137
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-20T11:46:46.000Z",
+        "description": "she/her 🏳️‍⚧️ / just yapping about my life and shit I like or whatever comes to my mind / nsfw main: @meowycatgirl",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 101,
+                "username": "meowycatgirl"
+              }
+            ]
+          }
+        },
+        "id": "1605167692125802496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133311857389707712",
+        "name": "emmy",
+        "pinned_tweet_id": "2128451402766622942",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1605167692125802496/1762618688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131516868590465025/1nYxsj52_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 615,
+          "following_count": 203,
+          "like_count": 12963,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 763
+        },
+        "url": "",
+        "username": "sillymeowy_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

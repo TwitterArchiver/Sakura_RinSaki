@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2131942850795630828",
+    "created_at": "2026-12-13T09:47:55.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:47:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132049869078696116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "851800924968304640",
+          "start": 0,
+          "username": "ray21447343"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132049869078696116",
+    "in_reply_to_user_id": "851800924968304640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132021687566971377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ray21447343 咱有說同類  其他不請自來的咱不會理"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2131942850795630828",
+        "created_at": "2026-12-13T09:47:55.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132049869078696116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "851800924968304640",
+              "start": 0,
+              "username": "ray21447343"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132049869078696116",
+        "in_reply_to_user_id": "851800924968304640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132021687566971377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ray21447343 咱有說同類  其他不請自來的咱不會理"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "851800924968304640",
+        "conversation_id": "2131942850795630828",
+        "created_at": "2026-12-13T07:55:56.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:55:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132021687566971377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1898849785559580672",
+              "start": 0,
+              "username": "Sakura_RinSaki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132021687566971377",
+        "in_reply_to_user_id": "1898849785559580672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131942850795630828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sakura_RinSaki 一律不建議在推上找w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2132049869078696116",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4137,
+          "following_count": 159,
+          "like_count": 7429,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6068
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-11T14:15:41.000Z",
+        "description": "🎮Play LoL/ Minecraft/ Steam games\n🥼Pharmacist/ Master's degree\n🐰TWICE& ONCE\n👾No Game No Life \n🌸M/ 4i/ Nylon fetish\n\nRandomly online\nVoice only/ No pics",
+        "id": "851800924968304640",
+        "is_identity_verified": false,
+        "location": "台北市, 台灣",
+        "most_recent_tweet_id": "2132026955923140747",
+        "name": "YZ",
+        "pinned_tweet_id": "2130324253602193449",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/851800924968304640/1622441058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1581771300686921728/i32wVSAt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 316,
+          "like_count": 1523,
+          "listed_count": 0,
+          "media_count": 1198,
+          "tweet_count": 1567
+        },
+        "url": "",
+        "username": "ray21447343",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133459350333317258",
+    "created_at": "2026-12-17T07:08:41.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T08:08:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133459350333317258"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Kenntnis22/sta…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/Kenntnis22/status/2133360275407372709",
+          "start": 39,
+          "url": "https://t.co/rNCKLBlwrr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133459350333317258",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133360275407372709",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "原來還有這樣子的分類嗎...\n父愛跟母愛同時缺乏使咱變成了好有缺陷的人... https://t.co/rNCKLBlwrr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2133299240361222144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsAWz1XYAAkzj5.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2133299240403091456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsAWz_WQAAQQYV.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2133299240373764096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsAWz4WwAANZe5.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2133299240361152512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsAWz1WUAAo_l8.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1589,
+        "media_key": "3_2133299240348581888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsAWzyWgAAaj96.jpg",
+        "width": 1192
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133459350333317258",
+        "created_at": "2026-12-17T07:08:41.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T08:08:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133459350333317258"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Kenntnis22/sta…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/Kenntnis22/status/2133360275407372709",
+              "start": 39,
+              "url": "https://t.co/rNCKLBlwrr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133459350333317258",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133360275407372709",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "原來還有這樣子的分類嗎...\n父愛跟母愛同時缺乏使咱變成了好有缺陷的人... https://t.co/rNCKLBlwrr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133299240361222144",
+            "3_2133299240403091456",
+            "3_2133299240373764096",
+            "3_2133299240361152512",
+            "3_2133299240348581888"
+          ]
+        },
+        "author_id": "1535701819812462600",
+        "conversation_id": "2133360275407372709",
+        "created_at": "2026-12-17T00:35:00.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T01:35:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133360275407372709"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FXKWatwMV5",
+              "end": 42,
+              "expanded_url": "https://x.com/Kenntnis22/status/2133360275407372709/photo/1",
+              "media_key": "3_2133299240361222144",
+              "start": 19,
+              "url": "https://t.co/FXKWatwMV5"
+            },
+            {
+              "display_url": "pic.x.com/FXKWatwMV5",
+              "end": 42,
+              "expanded_url": "https://x.com/Kenntnis22/status/2133360275407372709/photo/2",
+              "media_key": "3_2133299240403091456",
+              "start": 19,
+              "url": "https://t.co/FXKWatwMV5"
+            },
+            {
+              "display_url": "pic.x.com/FXKWatwMV5",
+              "end": 42,
+              "expanded_url": "https://x.com/Kenntnis22/status/2133360275407372709/photo/3",
+              "media_key": "3_2133299240373764096",
+              "start": 19,
+              "url": "https://t.co/FXKWatwMV5"
+            },
+            {
+              "display_url": "pic.x.com/FXKWatwMV5",
+              "end": 42,
+              "expanded_url": "https://x.com/Kenntnis22/status/2133360275407372709/photo/4",
+              "media_key": "3_2133299240361152512",
+              "start": 19,
+              "url": "https://t.co/FXKWatwMV5"
+            },
+            {
+              "display_url": "pic.x.com/FXKWatwMV5",
+              "end": 42,
+              "expanded_url": "https://x.com/Kenntnis22/status/2133360275407372709/photo/5",
+              "media_key": "3_2133299240348581888",
+              "start": 19,
+              "url": "https://t.co/FXKWatwMV5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133360275407372709",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133299240361222144"
+          },
+          {
+            "media_key": "3_2133299240403091456"
+          },
+          {
+            "media_key": "3_2133299240373764096"
+          },
+          {
+            "media_key": "3_2133299240361152512"
+          },
+          {
+            "media_key": "3_2133299240348581888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 382,
+          "impression_count": 64238,
+          "like_count": 682,
+          "quote_count": 12,
+          "reply_count": 23,
+          "retweet_count": 87
+        },
+        "reply_settings": "everyone",
+        "text": "父性创伤和母性创伤，两种有趣的说法😆 https://t.co/FXKWatwMV5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2133459350333317258",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4208,
+          "following_count": 160,
+          "like_count": 7506,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6146
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-11T19:13:51.000Z",
+        "description": "不是民运，是社运。Proud to be Asian.",
+        "id": "1535701819812462600",
+        "is_identity_verified": false,
+        "location": "London",
+        "most_recent_tweet_id": "2133450872700973233",
+        "name": "Iggie🚁",
+        "pinned_tweet_id": "2133334141840003462",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535701819812462600/1772313541",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989830498378485760/_J7xn0Hs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59749,
+          "following_count": 481,
+          "like_count": 71382,
+          "listed_count": 288,
+          "media_count": 15365,
+          "tweet_count": 23734
+        },
+        "url": "",
+        "username": "Kenntnis22",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

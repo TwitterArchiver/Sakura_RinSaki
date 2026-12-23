@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2112942092280541284",
+    "created_at": "2026-10-22T11:54:15.000Z",
+    "display_text_range": [
+      24,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:54:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113237495676891298"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1220723474462924803",
+          "start": 0,
+          "username": "Xier0405"
+        },
+        {
+          "end": 23,
+          "id": "2027401037158776833",
+          "start": 10,
+          "username": "nai_rou75905"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113237495676891298",
+    "in_reply_to_user_id": "1220723474462924803",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112942092280541284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xier0405 @nai_rou75905 姆喵？ 沒吃糖嗎"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2340,
+        "media_key": "3_2112942086609887235",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKtogda4AMB1vA.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2112942092280541284",
+        "created_at": "2026-10-22T11:54:15.000Z",
+        "display_text_range": [
+          24,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:54:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113237495676891298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1220723474462924803",
+              "start": 0,
+              "username": "Xier0405"
+            },
+            {
+              "end": 23,
+              "id": "2027401037158776833",
+              "start": 10,
+              "username": "nai_rou75905"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113237495676891298",
+        "in_reply_to_user_id": "1220723474462924803",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112942092280541284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xier0405 @nai_rou75905 姆喵？ 沒吃糖嗎"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112942086609887235"
+          ]
+        },
+        "author_id": "1220723474462924803",
+        "conversation_id": "2112942092280541284",
+        "created_at": "2026-10-21T16:20:26.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:20:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112942092280541284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2027401037158776833",
+              "start": 6,
+              "username": "nai_rou75905"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E1nf30PlgB",
+              "end": 55,
+              "expanded_url": "https://x.com/Xier0405/status/2112942092280541284/photo/1",
+              "media_key": "3_2112942086609887235",
+              "start": 32,
+              "url": "https://t.co/E1nf30PlgB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112942092280541284",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112942086609887235"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 337,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一顆喵（\n@nai_rou75905 姐姐給咱的(ﾉ∀`*) https://t.co/E1nf30PlgB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2113237495676891298",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3191,
+          "following_count": 151,
+          "like_count": 7109,
+          "listed_count": 11,
+          "media_count": 327,
+          "tweet_count": 5634
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-24T15:02:23.000Z",
+        "description": "我是希爾，是一只可愛妹子  ｡:.ﾟヽ(*´∀`)ﾉﾟ.:｡ 最近比較喜歡研究mcu的東西~~\n音遊ᴿʰʸᵗʰᵐ🎵🕹️|科技愛好者ᵀᵉᶜʰ💻|裙裝ᴰʳᵉˢˢ 👗|跨女ᵀʳᵃⁿˢʷᵒᵐᵃⁿ 🏳️‍⚧️",
+        "id": "1220723474462924803",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113195189120745618",
+        "name": "希爾",
+        "pinned_tweet_id": "2038270151410462919",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1220723474462924803/1748701748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118539250352128/k0eWsg4J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 511,
+          "following_count": 396,
+          "like_count": 7720,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "Xier0405",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T15:11:25.000Z",
+        "description": "心裡是女生的星風🍥\n170cm / 59kg\n喜歡慢慢打扮自己、穿可愛的衣服、記錄變可愛的過程。\n偶爾分享生活與穿搭照～\n歡迎喜歡我的朋友一起聊天~\n藥娘一個🏳️‍⚧️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "threads.com/@tw2003.ig",
+                "end": 23,
+                "expanded_url": "https://www.threads.com/@tw2003.ig",
+                "start": 0,
+                "url": "https://t.co/mfp7DAmJDO"
+              }
+            ]
+          }
+        },
+        "id": "2027401037158776833",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113064628762841452",
+        "name": "星風",
+        "pinned_tweet_id": "2082961109649408211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027401037158776833/1778474451",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053696815309238272/YBW-2PXb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 80,
+          "like_count": 139,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 270
+        },
+        "url": "https://t.co/mfp7DAmJDO",
+        "username": "nai_rou75905",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

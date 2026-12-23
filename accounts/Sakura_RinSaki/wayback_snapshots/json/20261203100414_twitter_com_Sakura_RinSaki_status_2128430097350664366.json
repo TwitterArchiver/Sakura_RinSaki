@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2128417590301389084",
+    "created_at": "2026-12-03T10:04:14.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T11:04:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128430097350664366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2059358011056160768",
+          "start": 0,
+          "username": "qiouyuebai520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128430097350664366",
+    "in_reply_to_user_id": "2059358011056160768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128417590301389084",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qiouyuebai520 （呆。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 97200,
+        "height": 1080,
+        "media_key": "13_2128417446600327168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128417446600327168/img/m93v0pkO6yAlDJp0.jpg",
+        "public_metrics": {
+          "view_count": 328
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128417446600327168/vid/avc1/480x270/ozYkQCBHeMs7DJ71.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128417446600327168/vid/avc1/1920x1080/NtRYRoAeoM2oVxPg.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128417446600327168/vid/avc1/640x360/ODoamchbL_wkvXIY.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128417446600327168/pl/mFfHAYi7YrKE5NkF.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128417446600327168/vid/avc1/1280x720/1T9YzErVH3WHrNoH.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2128417590301389084",
+        "created_at": "2026-12-03T10:04:14.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:04:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128430097350664366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2059358011056160768",
+              "start": 0,
+              "username": "qiouyuebai520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128430097350664366",
+        "in_reply_to_user_id": "2059358011056160768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128417590301389084",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qiouyuebai520 （呆。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128417446600327168"
+          ]
+        },
+        "author_id": "2059358011056160768",
+        "conversation_id": "2128417590301389084",
+        "created_at": "2026-12-03T09:14:32.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:14:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128417590301389084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qJXloDuEyj",
+              "end": 156,
+              "expanded_url": "https://x.com/qiouyuebai520/status/2128417590301389084/video/1",
+              "media_key": "13_2128417446600327168",
+              "start": 133,
+              "url": "https://t.co/qJXloDuEyj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128417590301389084",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128417446600327168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 698,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "這是我第一次和香港的男娘做愛，因為對方是香港原住民所以根本不會講華語，只能硬著頭皮講學的不好的粵語了，但是我感覺我很開心，因為他真的很溫柔但是性愛又如此激烈，我喜歡這種剛中帶柔的性愛❤️，順便一提，月白12.4日就要回台北了，12.14日會飛回澳門然後去廣州喔❤️ https://t.co/qJXloDuEyj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2128430097350664366",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4070,
+          "following_count": 153,
+          "like_count": 7270,
+          "listed_count": 11,
+          "media_count": 360,
+          "tweet_count": 5933
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T19:38:22.000Z",
+        "description": "🔞NSFW｜這裡秋月白｜身高158｜我可以是世界第一美少年嗎？｜希望各位喜歡我的靈魂｜完全遵守X規則｜🚪52 可線下約會｜性成癮患者｜常駐大陸",
+        "id": "2059358011056160768",
+        "is_identity_verified": true,
+        "location": "🚪52解鎖好友位",
+        "most_recent_tweet_id": "2128417590301389084",
+        "name": "秋月白",
+        "pinned_tweet_id": "2120954916021965026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059358011056160768/1790680546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059358984008769536/3buR_yJs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10257,
+          "following_count": 78,
+          "like_count": 65,
+          "listed_count": 36,
+          "media_count": 50,
+          "tweet_count": 168
+        },
+        "url": "",
+        "username": "qiouyuebai520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

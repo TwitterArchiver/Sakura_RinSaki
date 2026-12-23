@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2128397973575155721",
+    "created_at": "2026-12-14T06:06:10.000Z",
+    "display_text_range": [
+      9,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T07:06:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132356455273820550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1356872033062150145",
+          "start": 0,
+          "username": "doge0u0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132356455273820550",
+    "in_reply_to_user_id": "1356872033062150145",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128397973575155721",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@doge0u0 咱也有想過這個.."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2128397973575155721",
+        "created_at": "2026-12-14T06:06:10.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T07:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132356455273820550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1356872033062150145",
+              "start": 0,
+              "username": "doge0u0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132356455273820550",
+        "in_reply_to_user_id": "1356872033062150145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128397973575155721",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@doge0u0 咱也有想過這個.."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1356872033062150145",
+        "conversation_id": "2128397973575155721",
+        "created_at": "2026-12-03T07:56:35.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128397973575155721"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128397973575155721",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 410,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我說那種上面寫著全國可飛的🐔算不算台獨啊\n全國可飛但不飛台灣，不就不認台灣嗎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2132356455273820550",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4216,
+          "following_count": 162,
+          "like_count": 7459,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6095
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-03T07:48:06.000Z",
+        "description": "為明知這世界是多麼的不友善\n卻仍堅持故我屹立於這片大地的你我\n與那該死的明天\n乾杯",
+        "id": "1356872033062150145",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129332424412914131",
+        "name": "Doge0u0",
+        "pinned_tweet_id": "2098481681523249645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1356872033062150145/1719349328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989583155737890817/jlcroo5n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 65,
+          "like_count": 2645,
+          "listed_count": 1,
+          "media_count": 80,
+          "tweet_count": 701
+        },
+        "url": "",
+        "username": "doge0u0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

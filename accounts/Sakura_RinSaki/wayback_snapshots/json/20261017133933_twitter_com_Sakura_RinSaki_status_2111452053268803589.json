@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2111334864259813792",
+    "created_at": "2026-10-17T13:39:33.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T14:39:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111452053268803589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2059358011056160768",
+          "start": 0,
+          "username": "qiouyuebai520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111452053268803589",
+    "in_reply_to_user_id": "2059358011056160768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111334864259813792",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qiouyuebai520 喵！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7821,
+        "height": 720,
+        "media_key": "13_2111334838779478016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111334838779478016/img/rEaHerD-XUyRlYTP.jpg",
+        "public_metrics": {
+          "view_count": 521
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111334838779478016/vid/avc1/480x270/-rjxMgZQs1p7r0ln.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111334838779478016/vid/avc1/640x360/7yuGZsQ146dApa9L.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111334838779478016/vid/avc1/1280x720/cQy2UILac8MTDZqD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111334838779478016/pl/pmR5J55qoeS2wvZi.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111334838775259137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUz32XsbIAEWn_f.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2111334864259813792",
+        "created_at": "2026-10-17T13:39:33.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:39:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111452053268803589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2059358011056160768",
+              "start": 0,
+              "username": "qiouyuebai520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111452053268803589",
+        "in_reply_to_user_id": "2059358011056160768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111334864259813792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qiouyuebai520 喵！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111334838779478016",
+            "3_2111334838775259137"
+          ]
+        },
+        "author_id": "2059358011056160768",
+        "conversation_id": "2111334864259813792",
+        "created_at": "2026-10-17T05:53:53.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T06:53:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111334864259813792"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qjr4w7jaNV",
+              "end": 89,
+              "expanded_url": "https://x.com/qiouyuebai520/status/2111334864259813792/video/1",
+              "media_key": "13_2111334838779478016",
+              "start": 66,
+              "url": "https://t.co/qjr4w7jaNV"
+            },
+            {
+              "display_url": "pic.x.com/qjr4w7jaNV",
+              "end": 89,
+              "expanded_url": "https://x.com/qiouyuebai520/status/2111334864259813792/video/1",
+              "media_key": "3_2111334838775259137",
+              "start": 66,
+              "url": "https://t.co/qjr4w7jaNV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111334864259813792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111334838779478016"
+          },
+          {
+            "media_key": "3_2111334838775259137"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 818,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "秋月白即將回到他忠誠的臺北！雖然11月10號左右就要回大陸了，（順帶一提，托運費比我機票貴，誰來打賞一下白白😢，白白常駐大陸喔～） https://t.co/qjr4w7jaNV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2111452053268803589",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3149,
+          "following_count": 148,
+          "like_count": 7086,
+          "listed_count": 12,
+          "media_count": 324,
+          "tweet_count": 5595
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T19:38:22.000Z",
+        "description": "🔞NSFW｜這裡秋月白｜身高158｜我可以是世界第一美少年嗎？｜希望各位喜歡我的靈魂｜完全遵守X規則｜🚪52 可線下約會｜性成癮患者｜常駐大陸",
+        "id": "2059358011056160768",
+        "is_identity_verified": false,
+        "location": "🚪52解鎖好友位",
+        "most_recent_tweet_id": "2111343062085730636",
+        "name": "秋月白",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059358011056160768/1790680546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059358984008769536/3buR_yJs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8934,
+          "following_count": 64,
+          "like_count": 49,
+          "listed_count": 33,
+          "media_count": 39,
+          "tweet_count": 102
+        },
+        "url": "",
+        "username": "qiouyuebai520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

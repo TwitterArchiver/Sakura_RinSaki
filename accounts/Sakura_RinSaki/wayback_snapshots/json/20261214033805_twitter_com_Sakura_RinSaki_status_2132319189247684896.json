@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2132146938212651476",
+    "created_at": "2026-12-14T03:38:05.000Z",
+    "display_text_range": [
+      14,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T04:38:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132319189247684896"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2027401037158776833",
+          "start": 0,
+          "username": "nai_rou75905"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132319189247684896",
+    "in_reply_to_user_id": "2027401037158776833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132146938212651476",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nai_rou75905 生日 快 樂！！！！！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 320,
+        "media_key": "3_2132146931518615552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZboVm4bMAA1Wk0.jpg",
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2132146938212651476",
+        "created_at": "2026-12-14T03:38:05.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T04:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132319189247684896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2027401037158776833",
+              "start": 0,
+              "username": "nai_rou75905"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132319189247684896",
+        "in_reply_to_user_id": "2027401037158776833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132146938212651476",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nai_rou75905 生日 快 樂！！！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132146931518615552"
+          ]
+        },
+        "author_id": "2027401037158776833",
+        "conversation_id": "2132146938212651476",
+        "created_at": "2026-12-13T16:13:38.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:13:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132146938212651476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rbkSBSLaZ2",
+              "end": 29,
+              "expanded_url": "https://x.com/nai_rou75905/status/2132146938212651476/photo/1",
+              "media_key": "3_2132146931518615552",
+              "start": 6,
+              "url": "https://t.co/rbkSBSLaZ2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132146938212651476",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132146931518615552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1652,
+          "like_count": 121,
+          "quote_count": 0,
+          "reply_count": 59,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天我生日 https://t.co/rbkSBSLaZ2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2132319189247684896",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4215,
+          "following_count": 160,
+          "like_count": 7450,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6087
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T15:11:25.000Z",
+        "description": "心裡是女生的星風🍥\n170cm / 59kg\n喜歡慢慢打扮自己、穿可愛的衣服、記錄變可愛的過程。\n偶爾分享生活與穿搭照～\n歡迎喜歡我的朋友一起聊天~\n藥娘一個🏳️‍⚧️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "threads.com/@tw2003.ig",
+                "end": 23,
+                "expanded_url": "https://www.threads.com/@tw2003.ig",
+                "start": 0,
+                "url": "https://t.co/mfp7DAmJDO"
+              }
+            ]
+          }
+        },
+        "id": "2027401037158776833",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132146938212651476",
+        "name": "星風",
+        "pinned_tweet_id": "2082961109649408211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027401037158776833/1778474451",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053696815309238272/YBW-2PXb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 110,
+          "like_count": 193,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 280
+        },
+        "url": "https://t.co/mfp7DAmJDO",
+        "username": "nai_rou75905",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

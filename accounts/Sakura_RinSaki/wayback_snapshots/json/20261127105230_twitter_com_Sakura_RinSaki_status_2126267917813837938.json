@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125978145656578048"
+      ],
+      "media_source_tweet_id": [
+        "2126083325932568793"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2126267917813837938",
+    "created_at": "2026-11-27T10:52:30.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:52:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126267917813837938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2085319803460583424",
+          "start": 3,
+          "username": "kirakira_r99"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6toLDhwVOO",
+          "end": 48,
+          "expanded_url": "https://x.com/kirakira_r99/status/2126083325932568793/photo/1",
+          "media_key": "3_2125978145656578048",
+          "start": 25,
+          "url": "https://t.co/6toLDhwVOO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126267917813837938",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125978145656578048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 541
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126083325932568793",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kirakira_r99: 瑞希　分岐点 https://t.co/6toLDhwVOO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2125978145656578048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYD93AwaoAA3nro.jpg",
+        "width": 2926
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125978145656578048"
+          ],
+          "media_source_tweet_id": [
+            "2126083325932568793"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2126267917813837938",
+        "created_at": "2026-11-27T10:52:30.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:52:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126267917813837938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2085319803460583424",
+              "start": 3,
+              "username": "kirakira_r99"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6toLDhwVOO",
+              "end": 48,
+              "expanded_url": "https://x.com/kirakira_r99/status/2126083325932568793/photo/1",
+              "media_key": "3_2125978145656578048",
+              "start": 25,
+              "url": "https://t.co/6toLDhwVOO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126267917813837938",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125978145656578048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 541
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126083325932568793",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kirakira_r99: 瑞希　分岐点 https://t.co/6toLDhwVOO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125978145656578048"
+          ]
+        },
+        "author_id": "2085319803460583424",
+        "conversation_id": "2126083325932568793",
+        "created_at": "2026-11-26T22:39:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126083325932568793"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6toLDhwVOO",
+              "end": 30,
+              "expanded_url": "https://x.com/kirakira_r99/status/2126083325932568793/photo/1",
+              "media_key": "3_2125978145656578048",
+              "start": 7,
+              "url": "https://t.co/6toLDhwVOO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126083325932568793",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125978145656578048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1361,
+          "impression_count": 54756,
+          "like_count": 6780,
+          "quote_count": 31,
+          "reply_count": 9,
+          "retweet_count": 541
+        },
+        "reply_settings": "everyone",
+        "text": "瑞希　分岐点 https://t.co/6toLDhwVOO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2126267917813837938",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3229,
+          "following_count": 154,
+          "like_count": 7219,
+          "listed_count": 11,
+          "media_count": 347,
+          "tweet_count": 5840
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T11:06:37.000Z",
+        "description": "荧光噩梦\n@tateno_a",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "tateno_a"
+              }
+            ]
+          }
+        },
+        "id": "2085319803460583424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126140131023397115",
+        "name": "头疼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085319803460583424/1790396195",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091642248282947584/0QhB4rqg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2794,
+          "following_count": 17,
+          "like_count": 1039,
+          "listed_count": 10,
+          "media_count": 107,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "kirakira_r99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

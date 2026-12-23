@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133722590938321348",
+    "created_at": "2026-12-19T01:17:06.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T02:17:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134095649042006018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1942900554390458368",
+          "start": 0,
+          "username": "n3mu__30mg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134095649042006018",
+    "in_reply_to_user_id": "1942900554390458368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133722590938321348",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@n3mu__30mg 生日快樂~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2133722579341062145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyBYYbasAEK3bc.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133722590938321348",
+        "created_at": "2026-12-19T01:17:06.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T02:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134095649042006018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942900554390458368",
+              "start": 0,
+              "username": "n3mu__30mg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134095649042006018",
+        "in_reply_to_user_id": "1942900554390458368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133722590938321348",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@n3mu__30mg 生日快樂~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133722579341062145"
+          ]
+        },
+        "author_id": "1942900554390458368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133722590938321348",
+        "created_at": "2026-12-18T00:34:42.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T01:34:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133722590938321348"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0dkAjbGvOB",
+              "end": 35,
+              "expanded_url": "https://x.com/n3mu__30mg/status/2133722590938321348/photo/1",
+              "media_key": "3_2133722579341062145",
+              "start": 12,
+              "url": "https://t.co/0dkAjbGvOB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133722590938321348",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133722579341062145"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1638,
+          "like_count": 108,
+          "quote_count": 0,
+          "reply_count": 37,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天是我的18歲生日哦 https://t.co/0dkAjbGvOB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨\n小黑暗 @moon_sakiki丨\ntg:SukuMurong丨\nVRC: 吸血喵絨絨丨\n家豬： @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 85,
+                "start": 70,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 115,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 92,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2134095649042006018",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4214,
+          "following_count": 161,
+          "like_count": 7526,
+          "listed_count": 11,
+          "media_count": 372,
+          "tweet_count": 6170
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T10:56:15.000Z",
+        "description": "ISTJ-T｜互fo欢迎｜有對象｜彼氏いないと死ぬ♡\n避難小號 @nm__m3lty",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 32,
+                "username": "nm__m3lty"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__yz1ux0",
+                "end": 23,
+                "expanded_url": "https://ngl.link/__yz1ux0",
+                "start": 0,
+                "url": "https://t.co/2kMfRsDd1m"
+              }
+            ]
+          }
+        },
+        "id": "1942900554390458368",
+        "is_identity_verified": false,
+        "location": "粉色的小狗房間",
+        "most_recent_tweet_id": "2133722590938321348",
+        "name": "麻醉剂💉🍥",
+        "pinned_tweet_id": "2129816752699912259",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942900554390458368/1795416840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129817104425930752/NaHQsFrD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 53,
+          "like_count": 1634,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 72
+        },
+        "url": "https://t.co/2kMfRsDd1m",
+        "username": "n3mu__30mg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

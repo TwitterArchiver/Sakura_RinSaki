@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2113023948241899561",
+    "created_at": "2026-10-21T21:45:42.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T22:45:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113023948241899561"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1604837080663617537",
+          "start": 3,
+          "username": "Natsukikawaii_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113023948241899561",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112775927860183089",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Natsukikawaii_: 已經很久沒有做什麼都提不起勁的感覺了\n像個屍體一樣 等著死亡的那天到來"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2113023948241899561",
+        "created_at": "2026-10-21T21:45:42.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T22:45:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113023948241899561"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1604837080663617537",
+              "start": 3,
+              "username": "Natsukikawaii_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113023948241899561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112775927860183089",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Natsukikawaii_: 已經很久沒有做什麼都提不起勁的感覺了\n像個屍體一樣 等著死亡的那天到來"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1604837080663617537",
+        "conversation_id": "2112775927860183089",
+        "created_at": "2026-10-21T05:20:09.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:20:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112775927860183089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112775927860183089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 235,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "已經很久沒有做什麼都提不起勁的感覺了\n像個屍體一樣 等著死亡的那天到來"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2113023948241899561",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3188,
+          "following_count": 150,
+          "like_count": 7098,
+          "listed_count": 11,
+          "media_count": 326,
+          "tweet_count": 5621
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-19T13:52:40.000Z",
+        "description": "門檻🚪520丨提供陪聊 偶爾會發大尺度照片丨銀行轉帳請私訊我丨171cm/52kg丨重度憂鬱丨喜歡吃豆皮丨持證含糖🍥\n-\n可投餵夏希ᐡ ̳ᴗ ̫ ᴗ ̳ᐡ（綠界⬇️）\n使用綠界入門檻請告訴我你是誰\nhttps://t.co/yCcMwWvjNm\n\n@Sakura_RinSaki 老婆大人♥︎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 124,
+                "username": "Sakura_RinSaki"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/aPtD",
+                "end": 122,
+                "expanded_url": "http://a.ecpay.tw/aPtD",
+                "start": 99,
+                "url": "https://t.co/yCcMwWvjNm"
+              }
+            ]
+          }
+        },
+        "id": "1604837080663617537",
+        "is_identity_verified": false,
+        "location": "大宋 - 白帝城",
+        "most_recent_tweet_id": "2112775927860183089",
+        "name": "夏希.‎˖٭*",
+        "pinned_tweet_id": "2043719412763828694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604837080663617537/1775157306",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043815957572038656/OBZDbXtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 54,
+          "like_count": 3249,
+          "listed_count": 2,
+          "media_count": 81,
+          "tweet_count": 1342
+        },
+        "url": "",
+        "username": "Natsukikawaii_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

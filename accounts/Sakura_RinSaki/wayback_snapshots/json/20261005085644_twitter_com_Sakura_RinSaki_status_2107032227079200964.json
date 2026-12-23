@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106886172068962305"
+      ],
+      "media_source_tweet_id": [
+        "2106886179144839586"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2107032227079200964",
+    "created_at": "2026-10-05T08:56:44.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:56:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107032227079200964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "701902171231551488",
+          "start": 3,
+          "username": "_LoveCuteThings"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lfZ8RcoXmW",
+          "end": 44,
+          "expanded_url": "https://x.com/_LoveCuteThings/status/2106886179144839586/photo/1",
+          "media_key": "3_2106886172068962305",
+          "start": 21,
+          "url": "https://t.co/lfZ8RcoXmW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107032227079200964",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106886172068962305"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 175
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106886179144839586",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_LoveCuteThings: https://t.co/lfZ8RcoXmW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1595,
+        "media_key": "3_2106886172068962305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT0pz4xaYAEHRMl.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106886172068962305"
+          ],
+          "media_source_tweet_id": [
+            "2106886179144839586"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2107032227079200964",
+        "created_at": "2026-10-05T08:56:44.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:56:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107032227079200964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "701902171231551488",
+              "start": 3,
+              "username": "_LoveCuteThings"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lfZ8RcoXmW",
+              "end": 44,
+              "expanded_url": "https://x.com/_LoveCuteThings/status/2106886179144839586/photo/1",
+              "media_key": "3_2106886172068962305",
+              "start": 21,
+              "url": "https://t.co/lfZ8RcoXmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107032227079200964",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106886172068962305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 175
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106886179144839586",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_LoveCuteThings: https://t.co/lfZ8RcoXmW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106886172068962305"
+          ]
+        },
+        "author_id": "701902171231551488",
+        "conversation_id": "2106886179144839586",
+        "created_at": "2026-10-04T23:16:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T00:16:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106886179144839586"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lfZ8RcoXmW",
+              "end": 23,
+              "expanded_url": "https://x.com/_LoveCuteThings/status/2106886179144839586/photo/1",
+              "media_key": "3_2106886172068962305",
+              "start": 0,
+              "url": "https://t.co/lfZ8RcoXmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106886179144839586",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106886172068962305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 12370,
+          "like_count": 1193,
+          "quote_count": 7,
+          "reply_count": 1,
+          "retweet_count": 175
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/lfZ8RcoXmW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2107032227079200964",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2914,
+          "following_count": 144,
+          "like_count": 6901,
+          "listed_count": 12,
+          "media_count": 314,
+          "tweet_count": 5527
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-22T22:51:33.000Z",
+        "description": "🐇𝐍͟𝐎͟ 𝐂͟𝐎͟𝐍͟𝐓͟𝐄͟𝐍͟𝐓͟ 𝐈͟𝐒͟ 𝐌͟𝐈͟𝐍͟𝐄!!🩷🌼☘️🌻pfp is not me🌿🌹🎀🌺☘️🌼",
+        "id": "701902171231551488",
+        "is_identity_verified": false,
+        "location": "🌹🧸🐹",
+        "most_recent_tweet_id": "2106886179144839586",
+        "name": "🐰 ᏣᏬͳᏋ, soft, cυ∂∂ℓу",
+        "pinned_tweet_id": "2053415799445164205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/701902171231551488/1791119490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103883769036111872/rLP_8CSU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159269,
+          "following_count": 8,
+          "like_count": 1264,
+          "listed_count": 1137,
+          "media_count": 6092,
+          "tweet_count": 6111
+        },
+        "url": "",
+        "username": "_LoveCuteThings",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2129585803785539945",
+    "created_at": "2026-12-06T14:36:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T15:36:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129585803785539945"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1892355906790445058",
+          "start": 3,
+          "username": "tdyprs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129585803785539945",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 867
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129396470550077457",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tdyprs: Dr.Aisyah Dahlan Said: \"Anxiety disorder biasanya terjadi pada orang yg mentalnya di hancurkan oleh org terdekat. dia akan sela…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2129585803785539945",
+        "created_at": "2026-12-06T14:36:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:36:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129585803785539945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1892355906790445058",
+              "start": 3,
+              "username": "tdyprs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129585803785539945",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 867
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129396470550077457",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tdyprs: Dr.Aisyah Dahlan Said: \"Anxiety disorder biasanya terjadi pada orang yg mentalnya di hancurkan oleh org terdekat. dia akan sela…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1892355906790445058",
+        "conversation_id": "2129396470550077457",
+        "created_at": "2026-12-06T02:04:15.000Z",
+        "display_text_range": [
+          0,
+          234
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:04:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129396470550077457"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129396470550077457",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 421,
+          "impression_count": 85732,
+          "like_count": 3468,
+          "quote_count": 48,
+          "reply_count": 18,
+          "retweet_count": 867
+        },
+        "reply_settings": "everyone",
+        "text": "Dr.Aisyah Dahlan Said: \"Anxiety disorder biasanya terjadi pada orang yg mentalnya di hancurkan oleh org terdekat. dia akan selalu merasa kecewa, sedih, cemas &amp; sensitif. Ini semua akibat trauma karena memendam masalahnya sendiri.\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2129585803785539945",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4097,
+          "following_count": 155,
+          "like_count": 7316,
+          "listed_count": 11,
+          "media_count": 365,
+          "tweet_count": 6000
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-19T23:29:54.000Z",
+        "description": "deeptalk irl dm for me ⤵︎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/tdyprs?dmpr=ZD…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/tdyprs?dmpr=ZDg0bGlmaGV4YXEy&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/0V7op8XPxy"
+              }
+            ]
+          }
+        },
+        "id": "1892355906790445058",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129585397454062037",
+        "name": "tdyprs",
+        "pinned_tweet_id": "2125804805520302337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1892355906790445058/1795260853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124535653656645632/mrVGF824_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4395,
+          "following_count": 9,
+          "like_count": 1346,
+          "listed_count": 5,
+          "media_count": 66,
+          "tweet_count": 1279
+        },
+        "url": "https://t.co/0V7op8XPxy",
+        "username": "tdyprs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111433536804933632"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2111433575895859653",
+    "created_at": "2026-10-17T12:26:07.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:26:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111433575895859653"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cFrkhpkiku",
+          "end": 34,
+          "expanded_url": "https://x.com/Sakura_RinSaki/status/2111433575895859653/video/1",
+          "media_key": "13_2111433536804933632",
+          "start": 11,
+          "url": "https://t.co/cFrkhpkiku"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111433575895859653",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2111433536804933632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "上古凶獸捕食泡泡畫面 https://t.co/cFrkhpkiku"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12466,
+        "height": 720,
+        "media_key": "13_2111433536804933632",
+        "preview_image_url": "https://pbs.twimg.com/media/HU1RpPqasAAuUHq.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111433536804933632/vid/avc1/320x422/gGbeX8xSP6e06Brz.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111433536804933632/vid/avc1/480x634/rUA7HkS2QHiokzST.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111433536804933632/vid/avc1/544x720/0iXhlDEtzGvhAn9h.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111433536804933632/pl/GPb5CN3AEYItQ1X_.m3u8"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111433536804933632"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2111433575895859653",
+        "created_at": "2026-10-17T12:26:07.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:26:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111433575895859653"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cFrkhpkiku",
+              "end": 34,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2111433575895859653/video/1",
+              "media_key": "13_2111433536804933632",
+              "start": 11,
+              "url": "https://t.co/cFrkhpkiku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111433575895859653",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111433536804933632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上古凶獸捕食泡泡畫面 https://t.co/cFrkhpkiku"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2111433575895859653",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3145,
+          "following_count": 148,
+          "like_count": 7082,
+          "listed_count": 12,
+          "media_count": 324,
+          "tweet_count": 5593
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

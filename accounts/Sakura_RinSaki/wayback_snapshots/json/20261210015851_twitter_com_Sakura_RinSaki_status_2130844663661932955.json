@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2130343139906867252",
+    "created_at": "2026-12-10T01:58:51.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T02:58:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130844663661932955"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1377114572843184139",
+          "start": 0,
+          "username": "SONY846995"
+        },
+        {
+          "end": 24,
+          "id": "1265539726590783491",
+          "start": 12,
+          "username": "PuppyGirlKi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130844663661932955",
+    "in_reply_to_user_id": "1377114572843184139",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130601243068571943",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SONY846995 @PuppyGirlKi （盯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2130343139906867252",
+        "created_at": "2026-12-10T01:58:51.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T02:58:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130844663661932955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1377114572843184139",
+              "start": 0,
+              "username": "SONY846995"
+            },
+            {
+              "end": 24,
+              "id": "1265539726590783491",
+              "start": 12,
+              "username": "PuppyGirlKi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130844663661932955",
+        "in_reply_to_user_id": "1377114572843184139",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130601243068571943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SONY846995 @PuppyGirlKi （盯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1377114572843184139",
+        "conversation_id": "2130343139906867252",
+        "created_at": "2026-12-09T09:51:35.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T10:51:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130601243068571943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1265539726590783491",
+              "start": 0,
+              "username": "PuppyGirlKi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130601243068571943",
+        "in_reply_to_user_id": "1265539726590783491",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130343139906867252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PuppyGirlKi Oh my god, yes please 🥵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2130844663661932955",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4103,
+          "following_count": 159,
+          "like_count": 7404,
+          "listed_count": 11,
+          "media_count": 366,
+          "tweet_count": 6047
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-31T04:24:45.000Z",
+        "description": "日更帳 / 分享日常 廢文多請注意\n僅約日常出來玩  喜歡請關注我🥺\n座標台中🔪 /  歡迎找我打 #戰艦世界\n\n互fo私信\n\n#廢文 #日常帳",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 50,
+                "tag": "戰艦世界"
+              },
+              {
+                "end": 67,
+                "start": 64,
+                "tag": "廢文"
+              },
+              {
+                "end": 72,
+                "start": 68,
+                "tag": "日常帳"
+              }
+            ]
+          }
+        },
+        "id": "1377114572843184139",
+        "is_identity_verified": false,
+        "location": "台中市, 台灣",
+        "most_recent_tweet_id": "2130601243068571943",
+        "name": "SONY 好餓喵🐾🍨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1377114572843184139/1633020573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076347776183767040/B80YQAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 254,
+          "like_count": 1739,
+          "listed_count": 0,
+          "media_count": 442,
+          "tweet_count": 2297
+        },
+        "url": "",
+        "username": "SONY846995",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-27T07:06:09.000Z",
+        "description": "Wags tail at u... ❥ walkies?... 🐾 || 22 - Switch || \nObsessive Guard Dog 🤎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/puppygirlki",
+                "end": 23,
+                "expanded_url": "https://throne.com/puppygirlki",
+                "start": 0,
+                "url": "https://t.co/twlpiNGB8j"
+              }
+            ]
+          }
+        },
+        "id": "1265539726590783491",
+        "is_identity_verified": false,
+        "location": "Going 4 a walk 🐕 || ‼️MDNI‼️",
+        "most_recent_tweet_id": "2130841796133658777",
+        "name": "꒦₊˚ ꒰🐶 Kiki ♡˚⊹",
+        "pinned_tweet_id": "2130343139906867252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1265539726590783491/1796355040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958019905179025408/1sSiL4ak_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 265,
+          "like_count": 7727,
+          "listed_count": 2,
+          "media_count": 33,
+          "tweet_count": 491
+        },
+        "url": "https://t.co/twlpiNGB8j",
+        "username": "PuppyGirlKi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

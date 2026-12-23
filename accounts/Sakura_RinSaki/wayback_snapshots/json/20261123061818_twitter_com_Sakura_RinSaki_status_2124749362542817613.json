@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2124749294452592746",
+    "created_at": "2026-11-23T06:18:18.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:18:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124749362542817613"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "threads.com/share/_73Per9Go",
+          "end": 23,
+          "expanded_url": "https://www.threads.com/share/_73Per9Go",
+          "start": 0,
+          "status": 200,
+          "title": "黎枂尋 | 中性Vtuber (@liwoxun.foxx) on Threads",
+          "unwound_url": "https://www.threads.com/@liwoxun.foxx/post/DgEnXvYkdbl",
+          "url": "https://t.co/fjryb86TJQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124749362542817613",
+    "in_reply_to_user_id": "1898849785559580672",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124749294452592746",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/fjryb86TJQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 592,
+        "media_key": "3_2124749288853127168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXygOIbawAAbYpc.jpg",
+        "width": 592
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2124749294452592746",
+        "created_at": "2026-11-23T06:18:18.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:18:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124749362542817613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "threads.com/share/_73Per9Go",
+              "end": 23,
+              "expanded_url": "https://www.threads.com/share/_73Per9Go",
+              "start": 0,
+              "status": 200,
+              "title": "黎枂尋 | 中性Vtuber (@liwoxun.foxx) on Threads",
+              "unwound_url": "https://www.threads.com/@liwoxun.foxx/post/DgEnXvYkdbl",
+              "url": "https://t.co/fjryb86TJQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124749362542817613",
+        "in_reply_to_user_id": "1898849785559580672",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124749294452592746",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/fjryb86TJQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124749288853127168"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2124749294452592746",
+        "created_at": "2026-11-23T06:18:02.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:18:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124749294452592746"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f5m8fJG9gA",
+              "end": 43,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2124749294452592746/photo/1",
+              "media_key": "3_2124749288853127168",
+              "start": 20,
+              "url": "https://t.co/f5m8fJG9gA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124749294452592746",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124749288853127168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "咱是病嬌~ 得不到愛的話就要你們的血~ https://t.co/f5m8fJG9gA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2124749362542817613",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3221,
+          "following_count": 153,
+          "like_count": 7160,
+          "listed_count": 11,
+          "media_count": 345,
+          "tweet_count": 5801
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

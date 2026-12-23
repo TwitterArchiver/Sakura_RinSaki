@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2126296161975976266",
+    "created_at": "2026-11-27T13:13:27.000Z",
+    "display_text_range": [
+      16,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T14:13:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126303390699508168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126303390699508168",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126296161975976266",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 完全不知道是什麼 咱只知道自己有一群朋友"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2126296161975976266",
+        "created_at": "2026-11-27T13:13:27.000Z",
+        "display_text_range": [
+          16,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126303390699508168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126303390699508168",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126296161975976266",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 完全不知道是什麼 咱只知道自己有一群朋友"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113284221477519360",
+        "conversation_id": "2126296161975976266",
+        "created_at": "2026-11-27T12:44:44.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126296161975976266"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126296161975976266",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 515,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "跨圈太吵了，所有人都在为小岛酱那点事吵个半天，MTF only群里全是关于这个事的消息，吵到最后还剩什么呢，还剩还剩一堆作业和考试，还剩上不完的班，还剩找不到的工作，还剩明天还有什么地方能住，还剩能不能吃到下顿饭，还剩咱可怜的雪儿无人在意"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2126303390699508168",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3229,
+          "following_count": 154,
+          "like_count": 7220,
+          "listed_count": 11,
+          "media_count": 348,
+          "tweet_count": 5851
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "这里是枫糖MapleSugar🍥🏳️‍⚧️喵～\n一个出生于2009年04月16日的进入到错误身体里的女孩子喵\n咱喜欢听很多种类型的音乐，喜欢养很多种类型的植物，还喜欢Undertale&AUs\nQQ:3783134292\n希望能与大家和睦共处呀\n最好的妹妹:@qiuqiansuoo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 129,
+                "username": "qiuqiansuoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2126300563012985250",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2119377137375535337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 583,
+          "like_count": 8021,
+          "listed_count": 2,
+          "media_count": 42,
+          "tweet_count": 1195
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

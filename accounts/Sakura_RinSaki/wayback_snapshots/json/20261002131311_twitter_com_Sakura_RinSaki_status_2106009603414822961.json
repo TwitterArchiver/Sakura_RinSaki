@@ -1,0 +1,555 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2105978877898326420",
+    "created_at": "2026-10-02T13:13:11.000Z",
+    "display_text_range": [
+      77,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T14:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106009603414822961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1320354023451496450",
+          "start": 0,
+          "username": "PinkCatLoveSky"
+        },
+        {
+          "end": 29,
+          "id": "1373596163723567112",
+          "start": 16,
+          "username": "AC_Aqua_Crew"
+        },
+        {
+          "end": 42,
+          "id": "1954065593554083840",
+          "start": 30,
+          "username": "nisaki_meow"
+        },
+        {
+          "end": 55,
+          "id": "1234134115181457409",
+          "start": 43,
+          "username": "RIMUnawakon"
+        },
+        {
+          "end": 65,
+          "id": "1724348868585013248",
+          "start": 56,
+          "username": "KiriyoXX"
+        },
+        {
+          "end": 76,
+          "id": "2014962288567160832",
+          "start": 66,
+          "username": "yun228922"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106009603414822961",
+    "in_reply_to_user_id": "1320354023451496450",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105978877898326420",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PinkCatLoveSky @AC_Aqua_Crew @nisaki_meow @RIMUnawakon @KiriyoXX @yun228922 羨慕羨慕羨慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2105978869102891008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTnwn51bUAAF5Cs.jpg",
+        "width": 2252
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2105978877898326420",
+        "created_at": "2026-10-02T13:13:11.000Z",
+        "display_text_range": [
+          77,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106009603414822961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1320354023451496450",
+              "start": 0,
+              "username": "PinkCatLoveSky"
+            },
+            {
+              "end": 29,
+              "id": "1373596163723567112",
+              "start": 16,
+              "username": "AC_Aqua_Crew"
+            },
+            {
+              "end": 42,
+              "id": "1954065593554083840",
+              "start": 30,
+              "username": "nisaki_meow"
+            },
+            {
+              "end": 55,
+              "id": "1234134115181457409",
+              "start": 43,
+              "username": "RIMUnawakon"
+            },
+            {
+              "end": 65,
+              "id": "1724348868585013248",
+              "start": 56,
+              "username": "KiriyoXX"
+            },
+            {
+              "end": 76,
+              "id": "2014962288567160832",
+              "start": 66,
+              "username": "yun228922"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106009603414822961",
+        "in_reply_to_user_id": "1320354023451496450",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105978877898326420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PinkCatLoveSky @AC_Aqua_Crew @nisaki_meow @RIMUnawakon @KiriyoXX @yun228922 羨慕羨慕羨慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105978869102891008"
+          ]
+        },
+        "author_id": "1320354023451496450",
+        "conversation_id": "2105978877898326420",
+        "created_at": "2026-10-02T11:11:06.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T11:36:19.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105970124490715406",
+          "2105978877898326420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1373596163723567112",
+              "start": 9,
+              "username": "AC_Aqua_Crew"
+            },
+            {
+              "end": 35,
+              "id": "1954065593554083840",
+              "start": 23,
+              "username": "nisaki_meow"
+            },
+            {
+              "end": 49,
+              "id": "1234134115181457409",
+              "start": 37,
+              "username": "RIMUnawakon"
+            },
+            {
+              "end": 60,
+              "id": "1724348868585013248",
+              "start": 51,
+              "username": "KiriyoXX"
+            },
+            {
+              "end": 72,
+              "id": "2014962288567160832",
+              "start": 62,
+              "username": "yun228922"
+            },
+            {
+              "end": 89,
+              "id": "1320354023451496450",
+              "start": 74,
+              "username": "PinkCatLoveSky"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lPJnmZsfcI",
+              "end": 113,
+              "expanded_url": "https://x.com/PinkCatLoveSky/status/2105978877898326420/photo/1",
+              "media_key": "3_2105978869102891008",
+              "start": 90,
+              "url": "https://t.co/lPJnmZsfcI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105978877898326420",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105978869102891008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 456,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "面基！ 吃咖哩喵\n@AC_Aqua_Crew\n@nisaki_meow \n@RIMUnawakon \n@KiriyoXX \n@yun228922 \n@PinkCatLoveSky https://t.co/lPJnmZsfcI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2106009603414822961",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2884,
+          "following_count": 144,
+          "like_count": 6862,
+          "listed_count": 12,
+          "media_count": 312,
+          "tweet_count": 5492
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-25T13:18:36.000Z",
+        "description": "藍貓主導型系統 粉貓次之 偶爾有炸毛貓(會罵人)出現 還有更多未知人格喵\n確診:重度憂鬱\n直播小號@trashcancats\n——————————\n面基無傷人紀錄(自己根本不帶刀）多數時候是在照顧人 自己偶爾也會抑鬱相似 還會到處切換人格、解離 還會失去記憶 不好受😿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 49,
+                "username": "trashcancats"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pinkcatouo1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pinkcatouo1",
+                "start": 0,
+                "url": "https://t.co/7K5di5UTU7"
+              }
+            ]
+          }
+        },
+        "id": "1320354023451496450",
+        "is_identity_verified": false,
+        "location": "你的附近       在台灣     問喵問題！➡️",
+        "most_recent_tweet_id": "2106006746695360987",
+        "name": "粉天藍貓☀️☁️🌙",
+        "pinned_tweet_id": "2087597485330174044",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1320354023451496450/1785586770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057350986352734208/QXkn4_0I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1947,
+          "following_count": 2669,
+          "like_count": 110875,
+          "listed_count": 1,
+          "media_count": 449,
+          "tweet_count": 9354
+        },
+        "url": "https://t.co/7K5di5UTU7",
+        "username": "PinkCatLoveSky",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-21T11:23:56.000Z",
+        "description": "友跨順，幾乎只有轉推跟留言，偶爾發瘋\n想認識的看看自介喵\n自介→https://t.co/hKxZ74cKRs\n\n♡/@Blockil4H",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 59,
+                "username": "Blockil4H"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "about-me.ac-for-personal.com",
+                "end": 55,
+                "expanded_url": "https://about-me.ac-for-personal.com/",
+                "start": 32,
+                "url": "https://t.co/hKxZ74cKRs"
+              }
+            ]
+          }
+        },
+        "id": "1373596163723567112",
+        "is_identity_verified": false,
+        "location": "from tw",
+        "most_recent_tweet_id": "2105975336777433453",
+        "name": "AC(Aqua Crew)あくあクルー",
+        "pinned_tweet_id": "2105122977385988247",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373596163723567112/1638177119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1679760289552805888/_4c6cgLm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 106,
+          "like_count": 4373,
+          "listed_count": 2,
+          "media_count": 6,
+          "tweet_count": 462
+        },
+        "url": "",
+        "username": "AC_Aqua_Crew",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T06:22:12.000Z",
+        "description": "男娘07 168/50kg｜互fo扩列私信｜大帐@hgsbtin_nisaki 被封",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 24,
+                "username": "hgsbtin_nisaki"
+              }
+            ]
+          }
+        },
+        "id": "1954065593554083840",
+        "is_identity_verified": true,
+        "location": "台湾",
+        "most_recent_tweet_id": "2105472678325010924",
+        "name": "ニサキღ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954065593554083840/1787396403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088339600339271680/q700g5ih_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 438,
+          "following_count": 9,
+          "like_count": 446,
+          "listed_count": 5,
+          "media_count": 12,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "nisaki_meow",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-01T15:11:24.000Z",
+        "description": "MTF｜HRT |中度憂鬱重度未滿｜無藥可救拘束癖｜TK、DID、強高｜喜歡跟人貼貼歡迎來摸摸我抱抱我",
+        "id": "1234134115181457409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098388230353895753",
+        "name": "RIMU🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2096798415158194620",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1234134115181457409/1748197747",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926707064639733760/RweP_bSf_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 421,
+          "like_count": 626,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 570
+        },
+        "url": "",
+        "username": "RIMUnawakon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-14T08:49:58.000Z",
+        "description": "MTF / 台灣跨圈聯盟(https://t.co/deAyJObD6j) 召集人 / 重度依戀，台灣不抽象之藥娘王 / 自殺干預緊急應變小組 / 開發者兼企業家兼夢想家 / 全台接圓角 / 165、46kg",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "trans.kiriyo.link",
+                "end": 36,
+                "expanded_url": "http://trans.kiriyo.link",
+                "start": 13,
+                "url": "https://t.co/deAyJObD6j"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "world.kiriyo.link",
+                "end": 23,
+                "expanded_url": "http://world.kiriyo.link",
+                "start": 0,
+                "url": "https://t.co/HyV8DwVGOn"
+              }
+            ]
+          }
+        },
+        "id": "1724348868585013248",
+        "is_identity_verified": false,
+        "location": "Taiwan Taipei",
+        "most_recent_tweet_id": "2105971168465629651",
+        "name": "霧夜KiriyoX🍥™",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724348868585013248/1771069604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086693685950054400/aqvzC4Sq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 93,
+          "like_count": 226,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 300
+        },
+        "url": "https://t.co/HyV8DwVGOn",
+        "username": "KiriyoXX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-24T07:24:03.000Z",
+        "description": "殘存的櫻花碎片 終究會 重新開出 淡粉色的希望",
+        "id": "2014962288567160832",
+        "is_identity_verified": false,
+        "location": "高雄",
+        "most_recent_tweet_id": "2105994088965419262",
+        "name": "緣 落芳",
+        "pinned_tweet_id": "2098376031447269835",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014962288567160832/1783622849",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075953244208308224/9u9FlDco_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 321,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "yun228922",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

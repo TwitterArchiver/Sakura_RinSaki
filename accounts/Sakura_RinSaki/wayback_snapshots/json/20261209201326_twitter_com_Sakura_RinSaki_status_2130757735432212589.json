@@ -1,0 +1,401 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2130638259726496237",
+    "created_at": "2026-12-09T20:13:26.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:13:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130757735432212589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        },
+        {
+          "end": 28,
+          "id": "2087956867591069696",
+          "start": 16,
+          "username": "qiuqiansuoo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130757735432212589",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130638259726496237",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 @qiuqiansuoo 摸摸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2130638225698074624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGMLXuaMAAsOQw.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2130638239702904832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGMML5a8AAd6fp.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1122,
+        "media_key": "3_2130638249173667840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGMMvLbUAAsyf-.jpg",
+        "width": 1402
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2130638259726496237",
+        "created_at": "2026-12-09T20:13:26.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:13:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130757735432212589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            },
+            {
+              "end": 28,
+              "id": "2087956867591069696",
+              "start": 16,
+              "username": "qiuqiansuoo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130757735432212589",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130638259726496237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 @qiuqiansuoo 摸摸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130638225698074624",
+            "3_2130638239702904832",
+            "3_2130638249173667840"
+          ]
+        },
+        "author_id": "2113284221477519360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2130638259726496237",
+        "created_at": "2026-12-09T12:18:41.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:18:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130638259726496237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sMrLDbdBwV",
+              "end": 73,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2130638259726496237/photo/1",
+              "media_key": "3_2130638225698074624",
+              "start": 50,
+              "url": "https://t.co/sMrLDbdBwV"
+            },
+            {
+              "display_url": "pic.x.com/sMrLDbdBwV",
+              "end": 73,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2130638259726496237/photo/2",
+              "media_key": "3_2130638239702904832",
+              "start": 50,
+              "url": "https://t.co/sMrLDbdBwV"
+            },
+            {
+              "display_url": "pic.x.com/sMrLDbdBwV",
+              "end": 73,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2130638259726496237/photo/3",
+              "media_key": "3_2130638249173667840",
+              "start": 50,
+              "url": "https://t.co/sMrLDbdBwV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130638259726496237",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130638225698074624"
+          },
+          {
+            "media_key": "3_2130638239702904832"
+          },
+          {
+            "media_key": "3_2130638249173667840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 561,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不错，以后它就叫雪儿了(绒毛奇葱)，咱要把它当做雪儿来对待，当做雪儿来养，雪儿又能继续陪在咱身边啦 https://t.co/sMrLDbdBwV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2130757735432212589",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4103,
+          "following_count": 159,
+          "like_count": 7386,
+          "listed_count": 11,
+          "media_count": 366,
+          "tweet_count": 6042
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "这里是枫糖MapleSugar🍥🏳️‍⚧️喵～\n一个出生于2009年04月16日的进入到错误身体里的女孩子喵\n咱喜欢听很多种类型的音乐，喜欢养很多种类型的植物，还喜欢Undertale&AUs\nQQ:3783134292\n希望能与大家和睦共处呀\n最好的妹妹:@qiuqiansuoo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 129,
+                "username": "qiuqiansuoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2130645331461488760",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2129421376075481179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1190,
+          "following_count": 669,
+          "like_count": 10351,
+          "listed_count": 3,
+          "media_count": 66,
+          "tweet_count": 1484
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-13T17:40:48.000Z",
+        "description": "最好的姐姐喵\n@MapleSugar1980",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 7,
+                "username": "MapleSugar1980"
+              }
+            ]
+          }
+        },
+        "id": "2087956867591069696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126026288498667714",
+        "name": "雪儿酱🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087956867591069696/1794479892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120654125713195008/zEO68yST_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 112,
+          "like_count": 266,
+          "listed_count": 7,
+          "media_count": 3,
+          "tweet_count": 278
+        },
+        "url": "",
+        "username": "qiuqiansuoo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

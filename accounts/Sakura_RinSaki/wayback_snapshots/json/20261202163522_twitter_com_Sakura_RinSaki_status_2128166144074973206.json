@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128166119932674048"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2128166144074973206",
+    "created_at": "2026-12-02T16:35:22.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:35:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128166144074973206"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kYx2ijc9PO",
+          "end": 44,
+          "expanded_url": "https://x.com/Sakura_RinSaki/status/2128166144074973206/video/1",
+          "media_key": "13_2128166119932674048",
+          "start": 21,
+          "url": "https://t.co/kYx2ijc9PO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128166144074973206",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2128166119932674048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "小貓娘……撮撮撮……小貓娘……撮撮撮…… https://t.co/kYx2ijc9PO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5083,
+        "height": 1280,
+        "media_key": "13_2128166119932674048",
+        "preview_image_url": "https://pbs.twimg.com/media/HYjD06haIAAsyV8.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128166119932674048/vid/avc1/320x568/eM88dBuTqY2dJ2Lw.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128166119932674048/vid/avc1/480x852/5d2Al6BDi3JgTvDU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128166119932674048/vid/avc1/720x1280/iL7eZaNsLzGQbDyd.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128166119932674048/pl/3Hm_3zLywTRqFcvN.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128166119932674048"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2128166144074973206",
+        "created_at": "2026-12-02T16:35:22.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128166144074973206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kYx2ijc9PO",
+              "end": 44,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2128166144074973206/video/1",
+              "media_key": "13_2128166119932674048",
+              "start": 21,
+              "url": "https://t.co/kYx2ijc9PO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128166144074973206",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128166119932674048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小貓娘……撮撮撮……小貓娘……撮撮撮…… https://t.co/kYx2ijc9PO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2128166144074973206",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4018,
+          "following_count": 153,
+          "like_count": 7263,
+          "listed_count": 11,
+          "media_count": 360,
+          "tweet_count": 5929
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

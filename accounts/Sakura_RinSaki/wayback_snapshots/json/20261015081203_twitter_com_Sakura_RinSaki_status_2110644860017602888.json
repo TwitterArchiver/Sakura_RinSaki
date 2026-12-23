@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110644841441042432"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2110644860017602888",
+    "created_at": "2026-10-15T08:12:03.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:09:23.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110644191005159460",
+      "2110644860017602888"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TlrI3LZHgX",
+          "end": 30,
+          "expanded_url": "https://x.com/Sakura_RinSaki/status/2110644860017602888/video/1",
+          "media_key": "13_2110644841441042432",
+          "start": 7,
+          "url": "https://t.co/TlrI3LZHgX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110644860017602888",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2110644841441042432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "炸男廁的來喵 https://t.co/TlrI3LZHgX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8428,
+        "height": 960,
+        "media_key": "13_2110644167609376768",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110644167609376768/img/6ELOfkaMGrNjckX1.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644167609376768/vid/avc1/320x568/JUaJFfTDclXI7e5A.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644167609376768/vid/avc1/480x852/N-TnFGwHQVTXB9co.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644167609376768/vid/avc1/540x960/1UWWu5T_5RVFrVLq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110644167609376768/pl/dSJdBLXU0wJVECYi.m3u8"
+          }
+        ],
+        "width": 540
+      },
+      {
+        "duration_ms": 8428,
+        "height": 960,
+        "media_key": "13_2110644841441042432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110644841441042432/img/73H6oRX_E48EUmwM.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644841441042432/vid/avc1/320x568/fqJ5qeqZDbkGHopx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644841441042432/vid/avc1/480x852/6ql17wyAebyb81iK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110644841441042432/vid/avc1/540x960/AohGodciQWRGtGUR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110644841441042432/pl/6D0IIM8j1W7oWsR3.m3u8"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110644167609376768"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2110644191005159460",
+        "created_at": "2026-10-15T08:09:23.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:09:23.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110644191005159460",
+          "2110644860017602888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wed0W052rc",
+              "end": 29,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2110644191005159460/video/1",
+              "media_key": "13_2110644167609376768",
+              "start": 6,
+              "url": "https://t.co/wed0W052rc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110644191005159460",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110644167609376768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "炸男廁的來 https://t.co/wed0W052rc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110644841441042432"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2110644860017602888",
+        "created_at": "2026-10-15T08:12:03.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:09:23.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110644191005159460",
+          "2110644860017602888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TlrI3LZHgX",
+              "end": 30,
+              "expanded_url": "https://x.com/Sakura_RinSaki/status/2110644860017602888/video/1",
+              "media_key": "13_2110644841441042432",
+              "start": 7,
+              "url": "https://t.co/TlrI3LZHgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110644860017602888",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110644841441042432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "炸男廁的來喵 https://t.co/TlrI3LZHgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2110644860017602888",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2944,
+          "following_count": 148,
+          "like_count": 7071,
+          "listed_count": 12,
+          "media_count": 323,
+          "tweet_count": 5574
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

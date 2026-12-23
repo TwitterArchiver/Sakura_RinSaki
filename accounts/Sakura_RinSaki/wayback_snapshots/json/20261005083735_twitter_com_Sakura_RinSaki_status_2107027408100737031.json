@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106700752303624193"
+      ],
+      "media_source_tweet_id": [
+        "2106700826849038403"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2107027408100737031",
+    "created_at": "2026-10-05T08:37:35.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:37:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107027408100737031"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 31,
+          "start": 25,
+          "tag": "超かぐや姫"
+        },
+        {
+          "end": 53,
+          "start": 32,
+          "tag": "CosmicPrincessKaguya"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2008870725856477184",
+          "start": 3,
+          "username": "fanneko_o"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HM3Uz3tW13",
+          "end": 77,
+          "expanded_url": "https://x.com/fanneko_o/status/2106700826849038403/photo/1",
+          "media_key": "3_2106700752303624193",
+          "start": 54,
+          "url": "https://t.co/HM3Uz3tW13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107027408100737031",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106700752303624193"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1269
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106700826849038403",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fanneko_o: もの足りない！！\n\n＃超かぐや姫\n#CosmicPrincessKaguya https://t.co/HM3Uz3tW13"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2106700752303624193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTyBLCUbEAEgvUx.jpg",
+        "width": 2475
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106700752303624193"
+          ],
+          "media_source_tweet_id": [
+            "2106700826849038403"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2107027408100737031",
+        "created_at": "2026-10-05T08:37:35.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:37:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107027408100737031"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 31,
+              "start": 25,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 53,
+              "start": 32,
+              "tag": "CosmicPrincessKaguya"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2008870725856477184",
+              "start": 3,
+              "username": "fanneko_o"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HM3Uz3tW13",
+              "end": 77,
+              "expanded_url": "https://x.com/fanneko_o/status/2106700826849038403/photo/1",
+              "media_key": "3_2106700752303624193",
+              "start": 54,
+              "url": "https://t.co/HM3Uz3tW13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107027408100737031",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106700752303624193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1269
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106700826849038403",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fanneko_o: もの足りない！！\n\n＃超かぐや姫\n#CosmicPrincessKaguya https://t.co/HM3Uz3tW13"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106700752303624193"
+          ]
+        },
+        "author_id": "2008870725856477184",
+        "conversation_id": "2106700826849038403",
+        "created_at": "2026-10-04T10:59:52.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T11:59:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106700826849038403"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 10,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 38,
+              "start": 17,
+              "tag": "CosmicPrincessKaguya"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HM3Uz3tW13",
+              "end": 62,
+              "expanded_url": "https://x.com/fanneko_o/status/2106700826849038403/photo/1",
+              "media_key": "3_2106700752303624193",
+              "start": 39,
+              "url": "https://t.co/HM3Uz3tW13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106700826849038403",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106700752303624193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3558,
+          "impression_count": 297883,
+          "like_count": 29240,
+          "quote_count": 6,
+          "reply_count": 3,
+          "retweet_count": 1269
+        },
+        "reply_settings": "everyone",
+        "text": "もの足りない！！\n\n＃超かぐや姫\n#CosmicPrincessKaguya https://t.co/HM3Uz3tW13"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2107027408100737031",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2913,
+          "following_count": 144,
+          "like_count": 6883,
+          "listed_count": 12,
+          "media_count": 314,
+          "tweet_count": 5520
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-07T11:58:34.000Z",
+        "description": "まずはたくさんの中から見つけてくれてありがとう。作品を見ていただきありがとうございます🍀😊\n🍀 高一が漫画を描きまくります\n🎨 超かぐや姫！/妄想エンジェル \n\n❗❗20時もしくは21時に投稿します\n\n🍀面白いコメント待ってます😋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@fanneko_o",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@fanneko_o",
+                "start": 0,
+                "url": "https://t.co/8VME2u8CAY"
+              }
+            ]
+          }
+        },
+        "id": "2008870725856477184",
+        "is_identity_verified": false,
+        "location": "板タブの前",
+        "most_recent_tweet_id": "2106976432975163522",
+        "name": "ふぁんねこ",
+        "pinned_tweet_id": "2104526746804748329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008870725856477184/1790216766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080500779128098816/-5AohiH6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2914,
+          "following_count": 80,
+          "like_count": 4197,
+          "listed_count": 11,
+          "media_count": 100,
+          "tweet_count": 370
+        },
+        "url": "https://t.co/8VME2u8CAY",
+        "username": "fanneko_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2065755221897445771",
+    "created_at": "2026-11-09T12:24:15.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T13:24:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119768027218735383"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1886824109553975296",
+          "start": 0,
+          "username": "furiyaEndearing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119768027218735383",
+    "in_reply_to_user_id": "1886824109553975296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2065755221897445771",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@furiyaEndearing （偷看偷看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1156,
+        "media_key": "3_2065755214637047808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HKsJbEFaIAA92EE.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2065755221897445771",
+        "created_at": "2026-11-09T12:24:15.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T13:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119768027218735383"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1886824109553975296",
+              "start": 0,
+              "username": "furiyaEndearing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119768027218735383",
+        "in_reply_to_user_id": "1886824109553975296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2065755221897445771",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@furiyaEndearing （偷看偷看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2065755214637047808"
+          ]
+        },
+        "author_id": "1886824109553975296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2065755221897445771",
+        "created_at": "2026-06-13T11:16:39.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-06-13T12:16:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2065755221897445771"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 26,
+              "tag": "cosplay"
+            },
+            {
+              "end": 39,
+              "start": 35,
+              "tag": "非二元"
+            },
+            {
+              "end": 43,
+              "start": 40,
+              "tag": "男娘"
+            },
+            {
+              "end": 47,
+              "start": 44,
+              "tag": "药娘"
+            },
+            {
+              "end": 50,
+              "start": 48,
+              "tag": "腿"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uIEvVZucuX",
+              "end": 74,
+              "expanded_url": "https://x.com/furiyaEndearing/status/2065755221897445771/photo/1",
+              "media_key": "3_2065755214637047808",
+              "start": 51,
+              "url": "https://t.co/uIEvVZucuX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2065755221897445771",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2065755214637047808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 25014,
+          "like_count": 483,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "主人我已经躺好了～\n欸嘿嘿嘿！应该不会发生什么事吧\n#cosplay #非二元 #男娘 #药娘 #腿 https://t.co/uIEvVZucuX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2119768027218735383",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3204,
+          "following_count": 146,
+          "like_count": 7133,
+          "listed_count": 11,
+          "media_count": 335,
+          "tweet_count": 5697
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-04T17:08:34.000Z",
+        "description": "非二元小藥娘🍥拍照不修圖～\n想交一個可愛女朋友喵～\n一隻色色小奶貓～喵嗚～！\n出沒在北部(´･ω･`)\n#coser #药娘 #男娘 #伪娘 #跨性别",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 52,
+                "tag": "coser"
+              },
+              {
+                "end": 62,
+                "start": 59,
+                "tag": "药娘"
+              },
+              {
+                "end": 66,
+                "start": 63,
+                "tag": "男娘"
+              },
+              {
+                "end": 70,
+                "start": 67,
+                "tag": "伪娘"
+              },
+              {
+                "end": 75,
+                "start": 71,
+                "tag": "跨性别"
+              }
+            ]
+          }
+        },
+        "id": "1886824109553975296",
+        "is_identity_verified": false,
+        "location": "Taipei City, Taiwan",
+        "most_recent_tweet_id": "2113521420362031304",
+        "name": "柔奈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886824109553975296/1776187486",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114350768283422720/p1x4o7fZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 988,
+          "following_count": 38,
+          "like_count": 25,
+          "listed_count": 7,
+          "media_count": 5,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "furiyaEndearing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

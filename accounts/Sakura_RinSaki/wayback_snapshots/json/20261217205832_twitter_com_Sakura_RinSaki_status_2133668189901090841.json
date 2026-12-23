@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2133668189901090841",
+    "created_at": "2026-12-17T20:58:32.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T21:58:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133668189901090841"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wukz1og/status…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/wukz1og/status/2133507259628171697",
+          "start": 14,
+          "url": "https://t.co/MsOrbIKXTq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133668189901090841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133507259628171697",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "咱想跟大家永遠在一起... https://t.co/MsOrbIKXTq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2133668189901090841",
+        "created_at": "2026-12-17T20:58:32.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T21:58:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133668189901090841"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wukz1og/status…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/wukz1og/status/2133507259628171697",
+              "start": 14,
+              "url": "https://t.co/MsOrbIKXTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133668189901090841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133507259628171697",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "咱想跟大家永遠在一起... https://t.co/MsOrbIKXTq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2116558114661277696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2133507259628171697",
+        "created_at": "2026-12-17T10:19:04.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:19:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133507259628171697"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133507259628171697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 726,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "你有没有那种，面基很开心，但面基之后会特别失落，甚至产生戒断反应（猫猫是这种）心理学上称这种为分离戒断，主要是由于情感依赖与习惯导致的安全感缺失已及多巴胺骤然下降\n如果相遇的意义是分开，那么相遇没有意义\n但是分开的意义是为了下一次的相遇，那分开也似乎可以接受\n（但是我还是想要永远）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨\n小黑暗 @moon_sakiki丨\ntg:SukuMurong丨\nVRC: 吸血喵絨絨丨\n家豬： @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 85,
+                "start": 70,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 115,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 92,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2133668189901090841",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4210,
+          "following_count": 160,
+          "like_count": 7509,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6157
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-31T15:50:14.000Z",
+        "description": "努力活着ing\n我是谁：一只困在人类躯体里的猫，虚无主义与悲观主义集大成者，应当吞一千根针的罪人\n17Ⅱ双相ⅡMTX/FⅡ社恐Ⅱ泛性恋\n对象：@SWX2008姐姐：@Persisting97748 @MissPeacht妹妹：@sgxq0203小狗：@Dissociation233\n“过去未曾过去，未来也不会到来”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 71,
+                "username": "SWX2008"
+              },
+              {
+                "end": 98,
+                "start": 82,
+                "username": "Persisting97748"
+              },
+              {
+                "end": 110,
+                "start": 99,
+                "username": "MissPeacht"
+              },
+              {
+                "end": 122,
+                "start": 113,
+                "username": "sgxq0203"
+              },
+              {
+                "end": 141,
+                "start": 125,
+                "username": "Dissociation233"
+              }
+            ]
+          }
+        },
+        "id": "2116558114661277696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133626016270889117",
+        "name": "忧郁猫猫🍥",
+        "pinned_tweet_id": "2129161646295879817",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116558114661277696/1797176578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132139223377731584/pQiAHeem_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 142,
+          "like_count": 306,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 101
+        },
+        "url": "",
+        "username": "wukz1og",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

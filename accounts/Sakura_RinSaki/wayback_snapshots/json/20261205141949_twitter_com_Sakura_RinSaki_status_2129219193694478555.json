@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "1978701629542006878",
+    "created_at": "2026-12-05T14:19:49.000Z",
+    "display_text_range": [
+      29,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:19:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129219193694478555"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1390652924481527810",
+          "start": 0,
+          "username": "zqtlovekris99"
+        },
+        {
+          "end": 28,
+          "id": "1879395690230738944",
+          "start": 15,
+          "username": "Psych_Angel_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129219193694478555",
+    "in_reply_to_user_id": "1390652924481527810",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1978701629542006878",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zqtlovekris99 @Psych_Angel_ 呼吸抑制確實挺難受的"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Psych_Angel_].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Psych_Angel_",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Psych_Angel_"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1978701618662297600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G3XCo3jbUAAxom1.jpg",
+        "width": 867
+      },
+      {
+        "height": 2048,
+        "media_key": "3_1978701618695843840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G3XCo3rbMAABoZd.jpg",
+        "width": 867
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "1978701629542006878",
+        "created_at": "2026-12-05T14:19:49.000Z",
+        "display_text_range": [
+          29,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:19:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129219193694478555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1390652924481527810",
+              "start": 0,
+              "username": "zqtlovekris99"
+            },
+            {
+              "end": 28,
+              "id": "1879395690230738944",
+              "start": 15,
+              "username": "Psych_Angel_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129219193694478555",
+        "in_reply_to_user_id": "1390652924481527810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1978701629542006878",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zqtlovekris99 @Psych_Angel_ 呼吸抑制確實挺難受的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1978701618662297600",
+            "3_1978701618695843840"
+          ]
+        },
+        "author_id": "1390652924481527810",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "1978701629542006878",
+        "created_at": "2025-10-16T05:56:45.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2025-10-16T06:56:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1978701629542006878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 110,
+              "id": "1879395690230738944",
+              "start": 97,
+              "username": "Psych_Angel_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ivN3PaDmtx",
+              "end": 134,
+              "expanded_url": "https://x.com/zqtlovekris99/status/1978701629542006878/photo/1",
+              "media_key": "3_1978701618662297600",
+              "start": 111,
+              "url": "https://t.co/ivN3PaDmtx"
+            },
+            {
+              "display_url": "pic.x.com/ivN3PaDmtx",
+              "end": 134,
+              "expanded_url": "https://x.com/zqtlovekris99/status/1978701629542006878/photo/2",
+              "media_key": "3_1978701618695843840",
+              "start": 111,
+              "url": "https://t.co/ivN3PaDmtx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1978701629542006878",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1978701618662297600"
+          },
+          {
+            "media_key": "3_1978701618695843840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 137,
+          "impression_count": 75055,
+          "like_count": 427,
+          "quote_count": 13,
+          "reply_count": 25,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "求求你们不要再吃亚硝酸钠了，真的一点都不无痛，而是剧痛。除了图片里说的我还补充一点，身体可能会因为觉得你药物过量而产生呕吐物，但此时你已经肌肉痉挛了没办法吐出来，所以会被呕吐物活活憋死。图来自 @Psych_Angel_ https://t.co/ivN3PaDmtx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2129219193694478555",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4097,
+          "following_count": 155,
+          "like_count": 7303,
+          "listed_count": 11,
+          "media_count": 363,
+          "tweet_count": 5973
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女喵，备用 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀回fo请私信谢谢喵 | 闺蜜 @richelieu_ego 🐱 @Citrus_amara",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 9,
+                "username": "Grtr_nk"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "richelieu_ego"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "Citrus_amara"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekotonbo1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/nekotonbo1",
+                "start": 0,
+                "url": "https://t.co/WeibacoXza"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "is_identity_verified": false,
+        "location": "求求你们多发点提问箱吧😭",
+        "most_recent_tweet_id": "2129125625508282846",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "2100121987654045882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390652924481527810/1759414168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14907,
+          "following_count": 1847,
+          "like_count": 26882,
+          "listed_count": 16,
+          "media_count": 6565,
+          "tweet_count": 30952
+        },
+        "url": "https://t.co/WeibacoXza",
+        "username": "zqtlovekris99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2124038005807874048",
+    "created_at": "2026-11-22T08:56:21.000Z",
+    "display_text_range": [
+      32,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T09:56:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124426749752598787"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1763034943599607808",
+          "start": 0,
+          "username": "moonlight_ruri"
+        },
+        {
+          "end": 31,
+          "id": "2077698986593730560",
+          "start": 16,
+          "username": "omgnowihadfish"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124426749752598787",
+    "in_reply_to_user_id": "1763034943599607808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124038005807874048",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@moonlight_ruri @omgnowihadfish 是黃瓜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2124037992381882368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoZTOlbIAALtgv.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2124038005807874048",
+        "created_at": "2026-11-22T08:56:21.000Z",
+        "display_text_range": [
+          32,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:56:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124426749752598787"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1763034943599607808",
+              "start": 0,
+              "username": "moonlight_ruri"
+            },
+            {
+              "end": 31,
+              "id": "2077698986593730560",
+              "start": 16,
+              "username": "omgnowihadfish"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124426749752598787",
+        "in_reply_to_user_id": "1763034943599607808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124038005807874048",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@moonlight_ruri @omgnowihadfish 是黃瓜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124037992381882368"
+          ]
+        },
+        "author_id": "1763034943599607808",
+        "conversation_id": "2124038005807874048",
+        "created_at": "2026-11-21T07:11:37.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:11:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124038005807874048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 26,
+              "id": "2077698986593730560",
+              "start": 11,
+              "username": "omgnowihadfish"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6SD7m68KBi",
+              "end": 86,
+              "expanded_url": "https://x.com/moonlight_ruri/status/2124038005807874048/photo/1",
+              "media_key": "3_2124037992381882368",
+              "start": 63,
+              "url": "https://t.co/6SD7m68KBi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124038005807874048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124037992381882368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 7506,
+          "like_count": 197,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "可爱小药娘推荐第二期\n@omgnowihadfish \n网名黄瓜，来自台湾的跨性别女孩，非常可爱，皮肤白皙，貌美如花的小妹妹 https://t.co/6SD7m68KBi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2124426749752598787",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3216,
+          "following_count": 151,
+          "like_count": 7155,
+          "listed_count": 11,
+          "media_count": 342,
+          "tweet_count": 5759
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-02-29T02:55:00.000Z",
+        "description": "小天使｜蓝v必回｜femboy｜ENname：LunaRuri｜EN CN JP｜little angel｜Random thoughts｜Humor｜Entertainment｜beauty share｜Verified users follow back｜Submissions welcome｜Thanks",
+        "id": "1763034943599607808",
+        "is_identity_verified": true,
+        "location": "蓝v必回请耐心等待，有CD",
+        "most_recent_tweet_id": "2124410890456109554",
+        "name": "月璃_LunaRuri🏳️‍⚧️🍥🌸",
+        "pinned_tweet_id": "2064979619095392478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763034943599607808/1786895939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064945472159272961/vaDy2Hdw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19163,
+          "following_count": 1696,
+          "like_count": 1182,
+          "listed_count": 43,
+          "media_count": 728,
+          "tweet_count": 3463
+        },
+        "url": "",
+        "username": "moonlight_ruri",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T10:17:42.000Z",
+        "description": "16歲/來自台灣/🏳️‍⚧️跨性別者\n🥹(想找外國人交朋友)\n喜歡的遊戲minecraft/undertale/deltarune/oneshot/ultrakill/fnf/hollowknight\n--🍥HRT/2024/11/18🍥--",
+        "id": "2077698986593730560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124414265771872556",
+        "name": "黃瓜🏳️‍⚧️",
+        "pinned_tweet_id": "2116066976930119829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077698986593730560/1786688780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078467275045457920/C8_xhhEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1169,
+          "following_count": 968,
+          "like_count": 3489,
+          "listed_count": 0,
+          "media_count": 216,
+          "tweet_count": 858
+        },
+        "url": "",
+        "username": "omgnowihadfish",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

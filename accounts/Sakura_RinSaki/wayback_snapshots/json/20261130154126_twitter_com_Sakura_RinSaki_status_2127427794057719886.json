@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2127420748864348525",
+    "created_at": "2026-11-30T15:41:26.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:41:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127427794057719886"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1563082378175602688",
+          "start": 0,
+          "username": "yg112300"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127427794057719886",
+    "in_reply_to_user_id": "1563082378175602688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127420748864348525",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yg112300 哼喵哼喵！咱可愛嗎"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2127420748864348525",
+        "created_at": "2026-11-30T15:41:26.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:41:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127427794057719886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1563082378175602688",
+              "start": 0,
+              "username": "yg112300"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127427794057719886",
+        "in_reply_to_user_id": "1563082378175602688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127420748864348525",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yg112300 哼喵哼喵！咱可愛嗎"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563082378175602688",
+        "conversation_id": "2127420748864348525",
+        "created_at": "2026-11-30T15:13:26.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:13:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127420748864348525"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sakura_RinSaki…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/Sakura_RinSaki/status/2127102880008290426",
+              "start": 6,
+              "url": "https://t.co/o9xSA5cR6A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127420748864348525",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127102880008290426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "jump！ https://t.co/o9xSA5cR6A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2127427794057719886",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3348,
+          "following_count": 153,
+          "like_count": 7244,
+          "listed_count": 12,
+          "media_count": 355,
+          "tweet_count": 5890
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-26T08:34:27.000Z",
+        "description": "我们深深感觉寂寞，我们时刻盼望这种寂寞生活的终了",
+        "id": "1563082378175602688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127420748864348525",
+        "name": "八木独仙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563082378175602688/1789614669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100421735334162432/gQvFfjjE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 311,
+          "like_count": 14146,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "yg112300",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

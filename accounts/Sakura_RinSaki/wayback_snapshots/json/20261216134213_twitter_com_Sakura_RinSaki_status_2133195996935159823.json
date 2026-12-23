@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133195996935159823",
+    "created_at": "2026-12-16T13:42:13.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T14:42:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133195996935159823"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qaq_zzc/status…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/qaq_zzc/status/2132742646053642325",
+          "start": 10,
+          "url": "https://t.co/92S5Rh1Pkt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133195996935159823",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132742646053642325",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "嗚嗚嗚 感覺好好看 https://t.co/92S5Rh1Pkt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1320,
+        "media_key": "3_2132742633802133504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkGIC0bcAAeWeM.jpg",
+        "width": 1080
+      },
+      {
+        "height": 740,
+        "media_key": "3_2132742639980339200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkGIZ1bYAAq-EW.jpg",
+        "width": 740
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133195996935159823",
+        "created_at": "2026-12-16T13:42:13.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T14:42:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133195996935159823"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qaq_zzc/status…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/qaq_zzc/status/2132742646053642325",
+              "start": 10,
+              "url": "https://t.co/92S5Rh1Pkt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133195996935159823",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132742646053642325",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "嗚嗚嗚 感覺好好看 https://t.co/92S5Rh1Pkt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132742633802133504",
+            "3_2132742639980339200"
+          ]
+        },
+        "author_id": "1876432716645953538",
+        "conversation_id": "2132742646053642325",
+        "created_at": "2026-12-15T07:40:45.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:40:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132742646053642325"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 9,
+              "tag": "Nyaacho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mq96kBrDoZ",
+              "end": 41,
+              "expanded_url": "https://x.com/qaq_zzc/status/2132742646053642325/photo/1",
+              "media_key": "3_2132742633802133504",
+              "start": 18,
+              "url": "https://t.co/mq96kBrDoZ"
+            },
+            {
+              "display_url": "pic.x.com/mq96kBrDoZ",
+              "end": 41,
+              "expanded_url": "https://x.com/qaq_zzc/status/2132742646053642325/photo/2",
+              "media_key": "3_2132742639980339200",
+              "start": 18,
+              "url": "https://t.co/mq96kBrDoZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132742646053642325",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132742633802133504"
+          },
+          {
+            "media_key": "3_2132742639980339200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 247,
+          "impression_count": 30369,
+          "like_count": 1674,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "开袋即食😋😋🥰🥰\n#Nyaacho https://t.co/mq96kBrDoZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2133195996935159823",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4208,
+          "following_count": 160,
+          "like_count": 7494,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6133
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-07T00:57:01.000Z",
+        "description": "",
+        "id": "1876432716645953538",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132768625333621080",
+        "name": "zzcQAQ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1876432716645953538/1772460744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122149171356700673/dZMaOnI3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 85,
+          "like_count": 10303,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 234
+        },
+        "url": "",
+        "username": "qaq_zzc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

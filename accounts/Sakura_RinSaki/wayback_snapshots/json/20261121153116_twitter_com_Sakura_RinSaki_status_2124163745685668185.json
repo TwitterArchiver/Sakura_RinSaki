@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2124119578372710741",
+    "created_at": "2026-11-21T15:31:16.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:31:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124163745685668185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1565725061046161409",
+          "start": 0,
+          "username": "Kai_15m_cos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124163745685668185",
+    "in_reply_to_user_id": "1565725061046161409",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124119578372710741",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kai_15m_cos 🫂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2124119578372710741",
+        "created_at": "2026-11-21T15:31:16.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:31:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124163745685668185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1565725061046161409",
+              "start": 0,
+              "username": "Kai_15m_cos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124163745685668185",
+        "in_reply_to_user_id": "1565725061046161409",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124119578372710741",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kai_15m_cos 🫂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1565725061046161409",
+        "conversation_id": "2124119578372710741",
+        "created_at": "2026-11-21T12:35:46.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:35:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124119578372710741"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124119578372710741",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 101,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "嗯...該怎麼說呢 雖然我知道 只是一個無心的話 但是 還是很難過\n事情是這樣的 今天在店裡上班 一個客人呢 他無心的一句 怎麼全部都男生 其他人可能還好 但是我這麼努力想讓自己更像女生 下了多少心力 結果一句話打回原形"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2124163745685668185",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3220,
+          "following_count": 151,
+          "like_count": 7155,
+          "listed_count": 11,
+          "media_count": 341,
+          "tweet_count": 5747
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-02T15:35:32.000Z",
+        "description": "你好我是锕又：D\nCosplayer/HRT/木桶饭/骑士/科技\nHRT:2026/5/1\n诞生日:2006/4/24\n喜欢骑车 Cosplay 玩游戏 \n请大家多多指教！！！\n持证含糖喵",
+        "id": "1565725061046161409",
+        "is_identity_verified": false,
+        "location": "東京都",
+        "most_recent_tweet_id": "2124145930773704835",
+        "name": "我是錒又🍥",
+        "pinned_tweet_id": "2098518721409241497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1565725061046161409/1783650951",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095746814209388544/QwF4lY8i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 683,
+          "like_count": 1112,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 233
+        },
+        "url": "",
+        "username": "Kai_15m_cos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

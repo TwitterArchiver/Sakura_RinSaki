@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133970207144300977",
+    "created_at": "2026-12-19T03:21:50.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T04:21:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134127036025475246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1910928874906763264",
+          "start": 0,
+          "username": "Shouldbe_better"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134127036025475246",
+    "in_reply_to_user_id": "1910928874906763264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133970207144300977",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shouldbe_better 怎麼感覺是在說咱爸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133970207144300977",
+        "created_at": "2026-12-19T03:21:50.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T04:21:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134127036025475246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1910928874906763264",
+              "start": 0,
+              "username": "Shouldbe_better"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134127036025475246",
+        "in_reply_to_user_id": "1910928874906763264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133970207144300977",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shouldbe_better 怎麼感覺是在說咱爸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910928874906763264",
+        "conversation_id": "2133970207144300977",
+        "created_at": "2026-12-18T16:58:39.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T17:58:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133970207144300977"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133970207144300977",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1362,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "溫馨提醒\n「自私的人 無法與人共情」這是真的\n\n自私的人從來都不會意識到\n是自己的所作所為\n才導致對方情緒不穩定\n\n他完全不會想到自己的行為會傷害到對方\n重點他還能很清晰感覺到對方的情緒影響他\n但始終覺得是對方的問題"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨\n小黑暗 @moon_sakiki丨\ntg:SukuMurong丨\nVRC: 吸血喵絨絨丨\n家豬： @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 85,
+                "start": 70,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 115,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 92,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2134127036025475246",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134104675691683840/mEuLZRa2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4213,
+          "following_count": 160,
+          "like_count": 7573,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6178
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-12T05:32:18.000Z",
+        "description": "發瘋的小帳 |",
+        "id": "1910928874906763264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133986978442236063",
+        "name": "🥨 夾心脆脆 🥨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910928874906763264/1768892315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131993648174886912/h__UUWZB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 705,
+          "following_count": 35,
+          "like_count": 1173,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 1369
+        },
+        "url": "",
+        "username": "Shouldbe_better",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

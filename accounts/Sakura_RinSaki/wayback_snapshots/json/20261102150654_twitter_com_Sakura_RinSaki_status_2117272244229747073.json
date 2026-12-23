@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2117112689495572504",
+    "created_at": "2026-11-02T15:06:54.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:06:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117272244229747073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "754731084693196800",
+          "start": 0,
+          "username": "jsp_ch102"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117272244229747073",
+    "in_reply_to_user_id": "754731084693196800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117112689495572504",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jsp_ch102 生日快樂！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2117112096689446912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWF-PCjbYAAYCNM.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2117112689495572504",
+        "created_at": "2026-11-02T15:06:54.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:06:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117272244229747073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "754731084693196800",
+              "start": 0,
+              "username": "jsp_ch102"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117272244229747073",
+        "in_reply_to_user_id": "754731084693196800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117112689495572504",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jsp_ch102 生日快樂！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117112096689446912"
+          ]
+        },
+        "author_id": "754731084693196800",
+        "conversation_id": "2117112689495572504",
+        "created_at": "2026-11-02T04:32:53.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T05:32:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117112689495572504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xinv9dQd0M",
+              "end": 60,
+              "expanded_url": "https://x.com/jsp_ch102/status/2117112689495572504/photo/1",
+              "media_key": "3_2117112096689446912",
+              "start": 37,
+              "url": "https://t.co/Xinv9dQd0M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117112689495572504",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117112096689446912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2556,
+          "like_count": 180,
+          "quote_count": 1,
+          "reply_count": 61,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "祝福我自己\n\n以及今天出生的大家\n\n生日快樂 \n\n~2026/11/02 https://t.co/Xinv9dQd0M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2117272244229747073",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3182,
+          "following_count": 146,
+          "like_count": 7115,
+          "listed_count": 11,
+          "media_count": 333,
+          "tweet_count": 5670
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-17T17:34:47.000Z",
+        "description": "￤ 天 a.k.a. 羽鳥誠\n￤ ✦ ᴠʀᴄ：დTian~〞\n￤ ᴍᴜꜱɪᴄ / ᴅᴇʟɪᴄᴀᴄʏ / ᴊᴏᴜʀɴᴇʏ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/zh-tw/jspch102",
+                "end": 23,
+                "expanded_url": "https://lit.link/zh-tw/jspch102",
+                "start": 0,
+                "url": "https://t.co/kD1mRnFzDR"
+              }
+            ]
+          }
+        },
+        "id": "754731084693196800",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2117261000017867106",
+        "name": "羽鳥誠 დTian~〞",
+        "pinned_tweet_id": "1368164924271194117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/754731084693196800/1757568761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035998298801377280/e57iWS9H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1399,
+          "following_count": 5647,
+          "like_count": 99320,
+          "listed_count": 1,
+          "media_count": 1895,
+          "tweet_count": 10554
+        },
+        "url": "https://t.co/kD1mRnFzDR",
+        "username": "jsp_ch102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

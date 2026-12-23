@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2132439837382959252",
+    "created_at": "2026-12-14T13:44:09.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:44:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132471709790089430"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1801067258682478592",
+          "start": 0,
+          "username": "FemboyQueenCat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132471709790089430",
+    "in_reply_to_user_id": "1801067258682478592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132439837382959252",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FemboyQueenCat 帥姐姐~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3006,
+        "media_key": "3_2132439798300426241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfyssqaQAEN76L.jpg",
+        "width": 2274
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2132439837382959252",
+        "created_at": "2026-12-14T13:44:09.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:44:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132471709790089430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1801067258682478592",
+              "start": 0,
+              "username": "FemboyQueenCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132471709790089430",
+        "in_reply_to_user_id": "1801067258682478592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132439837382959252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FemboyQueenCat 帥姐姐~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132439798300426241"
+          ]
+        },
+        "author_id": "1801067258682478592",
+        "conversation_id": "2132439837382959252",
+        "created_at": "2026-12-14T11:37:30.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132439837382959252"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/APmgSflr86",
+              "end": 69,
+              "expanded_url": "https://x.com/FemboyQueenCat/status/2132439837382959252/photo/1",
+              "media_key": "3_2132439798300426241",
+              "start": 46,
+              "url": "https://t.co/APmgSflr86"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132439837382959252",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132439798300426241"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 550,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "某些人: 跨女只會穿符合性別刻板印象的衣服 跨性別根本就是幻想性化女性😭😭\n\n我:沒有啊🤓 https://t.co/APmgSflr86"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2132471709790089430",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4218,
+          "following_count": 162,
+          "like_count": 7475,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6101
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T01:41:22.000Z",
+        "description": "男娘女大/​有證藥娘🍥/mtf~mtx/努力pass中\n雖然偶爾搞抽象（包含但不限於鍵政 吐槽 碎碎唸）不過最近想走長文賽道🤔🫠\n\n然後有想認識的交朋友的都可以聊聊喔～\n（偷偷跟你們講 有按追蹤的私訊比較容易被回🤭🤭）\n不定期拍出好看的照片就會發 希望大家捧場囉",
+        "id": "1801067258682478592",
+        "is_identity_verified": false,
+        "location": "台灣",
+        "most_recent_tweet_id": "2132470023109177613",
+        "name": "昕瑜xing_yu⭐🐟🏳️‍⚧️",
+        "pinned_tweet_id": "2084672497157607427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801067258682478592/1785325105",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130254637039308800/tzMQfUvg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2199,
+          "following_count": 810,
+          "like_count": 4657,
+          "listed_count": 2,
+          "media_count": 307,
+          "tweet_count": 6061
+        },
+        "url": "",
+        "username": "FemboyQueenCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

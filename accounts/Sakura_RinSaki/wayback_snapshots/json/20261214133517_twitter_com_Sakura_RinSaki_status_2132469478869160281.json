@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2132425921265361358",
+    "created_at": "2026-12-14T13:35:17.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:35:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132469478869160281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2128145497806589952",
+          "start": 0,
+          "username": "autumnpear_1103"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132469478869160281",
+    "in_reply_to_user_id": "2128145497806589952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132425921265361358",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@autumnpear_1103 抽煙死全家！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2132425856425566209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfmBLIaoAEMOKG.jpg",
+        "width": 578
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2132425887392083968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfmC-faMAAukTg.jpg",
+        "width": 458
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2132425921265361358",
+        "created_at": "2026-12-14T13:35:17.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:35:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132469478869160281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2128145497806589952",
+              "start": 0,
+              "username": "autumnpear_1103"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132469478869160281",
+        "in_reply_to_user_id": "2128145497806589952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132425921265361358",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@autumnpear_1103 抽煙死全家！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132425856425566209",
+            "3_2132425887392083968"
+          ]
+        },
+        "author_id": "2128145497806589952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132425921265361358",
+        "created_at": "2026-12-14T10:42:12.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T11:42:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132425921265361358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C6xPymasdV",
+              "end": 28,
+              "expanded_url": "https://x.com/autumnpear_1103/status/2132425921265361358/photo/1",
+              "media_key": "3_2132425856425566209",
+              "start": 5,
+              "url": "https://t.co/C6xPymasdV"
+            },
+            {
+              "display_url": "pic.x.com/C6xPymasdV",
+              "end": 28,
+              "expanded_url": "https://x.com/autumnpear_1103/status/2132425921265361358/photo/2",
+              "media_key": "3_2132425887392083968",
+              "start": 5,
+              "url": "https://t.co/C6xPymasdV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132425921265361358",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132425856425566209"
+          },
+          {
+            "media_key": "3_2132425887392083968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1032,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我好绝望 https://t.co/C6xPymasdV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2132469478869160281",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4218,
+          "following_count": 162,
+          "like_count": 7468,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6100
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-02T15:17:34.000Z",
+        "description": "一只想变可爱的梨nya～\n生产日期2008.7.27/🍥since26.11.03/無证含糖中/180cm/62kg/家暴党/天残党/非年龄党/好想RLE.../不zc不od(真的吗)/负能警告⚠/爱玩舟和ba/同类私信互fo喵🥰（极度讨厌jz和🚬）\n最好的姐姐:@Sylvielove2022 @Suizmou",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 132,
+                "username": "Sylvielove2022"
+              },
+              {
+                "end": 156,
+                "start": 148,
+                "username": "Suizmou"
+              }
+            ]
+          }
+        },
+        "id": "2128145497806589952",
+        "is_identity_verified": false,
+        "location": "蔚蓝蜜糖的幻想乡☆",
+        "most_recent_tweet_id": "2132426522115878936",
+        "name": "autumn🍐🍥⁧🏳️‍⚧️",
+        "pinned_tweet_id": "2132003578055217593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128145497806589952/1796225066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132139033065381888/_X5rDMTI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 566,
+          "like_count": 727,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 404
+        },
+        "url": "",
+        "username": "autumnpear_1103",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

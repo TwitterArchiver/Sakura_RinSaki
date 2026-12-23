@@ -1,0 +1,581 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2131917558421115179",
+    "created_at": "2026-12-13T02:39:34.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T03:39:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131942072408043546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1051744812007739393",
+          "start": 0,
+          "username": "gaby901123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131942072408043546",
+    "in_reply_to_user_id": "1051744812007739393",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131917558421115179",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gaby901123 偷偷來高雄的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2131917165045641216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcEacAAhDkk.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165028929537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcAbcAEe9Fx.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165033046016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcBaQAAscSU.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165062455296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcIbAAAneYv.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165045633024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcEaUAAS04_.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165054050304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcGawAAgfXj.jpg",
+        "width": 4032
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2131917165075034112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcLa8AAzDGh.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165070831616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcKa0AAwbrj.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165058240513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcHasAEVB6Y.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165091778560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcPacAAJc8G.jpg",
+        "width": 4032
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2131917165058232320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcHakAAblLZ.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165087649792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcObcAAO6Kl.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165070827520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcKawAAbsvr.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2131917165087666176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYXXcObsAA03zq.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2131917558421115179",
+        "created_at": "2026-12-13T02:39:34.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131942072408043546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1051744812007739393",
+              "start": 0,
+              "username": "gaby901123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131942072408043546",
+        "in_reply_to_user_id": "1051744812007739393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131917558421115179",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gaby901123 偷偷來高雄的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131917165045641216",
+            "3_2131917165028929537",
+            "3_2131917165033046016",
+            "3_2131917165062455296",
+            "3_2131917165045633024",
+            "3_2131917165054050304",
+            "3_2131917165075034112",
+            "3_2131917165070831616",
+            "3_2131917165058240513",
+            "3_2131917165091778560",
+            "3_2131917165058232320",
+            "3_2131917165087649792",
+            "3_2131917165070827520",
+            "3_2131917165087666176"
+          ]
+        },
+        "author_id": "1051744812007739393",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131917558421115179",
+        "created_at": "2026-12-13T01:02:09.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T02:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131917558421115179"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/1",
+              "media_key": "3_2131917165045641216",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/2",
+              "media_key": "3_2131917165028929537",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/3",
+              "media_key": "3_2131917165033046016",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/4",
+              "media_key": "3_2131917165062455296",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/5",
+              "media_key": "3_2131917165045633024",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/6",
+              "media_key": "3_2131917165054050304",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/7",
+              "media_key": "3_2131917165075034112",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/8",
+              "media_key": "3_2131917165070831616",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/9",
+              "media_key": "3_2131917165058240513",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/10",
+              "media_key": "3_2131917165091778560",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/11",
+              "media_key": "3_2131917165058232320",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/12",
+              "media_key": "3_2131917165087649792",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/13",
+              "media_key": "3_2131917165070827520",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "pic.x.com/ekJUNEEiiP",
+              "end": 40,
+              "expanded_url": "https://x.com/gaby901123/status/2131917558421115179/photo/14",
+              "media_key": "3_2131917165087666176",
+              "start": 17,
+              "url": "https://t.co/ekJUNEEiiP"
+            },
+            {
+              "display_url": "x.com/kun_js0805/sta…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/kun_js0805/status/2131758464447984123",
+              "start": 41,
+              "url": "https://t.co/6CAynHCR9x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131917558421115179",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131917165045641216"
+          },
+          {
+            "media_key": "3_2131917165028929537"
+          },
+          {
+            "media_key": "3_2131917165033046016"
+          },
+          {
+            "media_key": "3_2131917165062455296"
+          },
+          {
+            "media_key": "3_2131917165045633024"
+          },
+          {
+            "media_key": "3_2131917165054050304"
+          },
+          {
+            "media_key": "3_2131917165075034112"
+          },
+          {
+            "media_key": "3_2131917165070831616"
+          },
+          {
+            "media_key": "3_2131917165058240513"
+          },
+          {
+            "media_key": "3_2131917165091778560"
+          },
+          {
+            "media_key": "3_2131917165058232320"
+          },
+          {
+            "media_key": "3_2131917165087649792"
+          },
+          {
+            "media_key": "3_2131917165070827520"
+          },
+          {
+            "media_key": "3_2131917165087666176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 193,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131758464447984123",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "吾自遠方來 與君共敘舊 Day1 https://t.co/ekJUNEEiiP https://t.co/6CAynHCR9x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2131942072408043546",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4097,
+          "following_count": 159,
+          "like_count": 7419,
+          "listed_count": 11,
+          "media_count": 366,
+          "tweet_count": 6056
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-15T08:01:18.000Z",
+        "description": "maru 台灣人TW 是個喜歡貼貼的人 歡迎跟我搭話~貼貼Ok ＋好友也ok 聊天ok 也是個比較缺陪伴的人 如果願意陪我 我會很開心～ \n\n💍:@leechng022\n\nVRchat ID:丸把刃maru discord:maru1123 女裝?：@haori901123 QQ:1282513842",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 73,
+                "username": "leechng022"
+              },
+              {
+                "end": 137,
+                "start": 125,
+                "username": "haori901123"
+              }
+            ]
+          }
+        },
+        "id": "1051744812007739393",
+        "is_identity_verified": false,
+        "location": "Keelung City, Taiwan",
+        "most_recent_tweet_id": "2131918552722747611",
+        "name": "丸把刃",
+        "pinned_tweet_id": "1571763471632723969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1051744812007739393/1725183471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1670278771289755648/-IFFNbGh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1539,
+          "following_count": 2720,
+          "like_count": 67201,
+          "listed_count": 9,
+          "media_count": 1181,
+          "tweet_count": 10415
+        },
+        "url": "",
+        "username": "gaby901123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

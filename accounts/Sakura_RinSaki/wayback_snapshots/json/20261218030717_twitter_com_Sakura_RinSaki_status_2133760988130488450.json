@@ -1,0 +1,402 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2133758622815653961",
+    "created_at": "2026-12-18T03:07:17.000Z",
+    "display_text_range": [
+      36,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T04:07:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133760988130488450"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1373596163723567112",
+          "start": 0,
+          "username": "AC_Aqua_Crew"
+        },
+        {
+          "end": 29,
+          "id": "1604837080663617537",
+          "start": 14,
+          "username": "Natsukikawaii_"
+        },
+        {
+          "end": 35,
+          "id": "1720665183188922368",
+          "start": 30,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133760988130488450",
+    "in_reply_to_user_id": "1373596163723567112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133759088005972136",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AC_Aqua_Crew @Natsukikawaii_ @grok 啊啊啊啊 艾草你完蛋了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2133758622815653961",
+        "created_at": "2026-12-18T03:07:17.000Z",
+        "display_text_range": [
+          36,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T04:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133760988130488450"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1373596163723567112",
+              "start": 0,
+              "username": "AC_Aqua_Crew"
+            },
+            {
+              "end": 29,
+              "id": "1604837080663617537",
+              "start": 14,
+              "username": "Natsukikawaii_"
+            },
+            {
+              "end": 35,
+              "id": "1720665183188922368",
+              "start": 30,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133760988130488450",
+        "in_reply_to_user_id": "1373596163723567112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133759088005972136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AC_Aqua_Crew @Natsukikawaii_ @grok 啊啊啊啊 艾草你完蛋了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1373596163723567112",
+        "conversation_id": "2133758622815653961",
+        "created_at": "2026-12-18T02:59:44.000Z",
+        "display_text_range": [
+          38,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T03:59:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133759088005972136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1604837080663617537",
+              "start": 0,
+              "username": "Natsukikawaii_"
+            },
+            {
+              "end": 31,
+              "id": "1898849785559580672",
+              "start": 16,
+              "username": "Sakura_RinSaki"
+            },
+            {
+              "end": 37,
+              "id": "1720665183188922368",
+              "start": 32,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133759088005972136",
+        "in_reply_to_user_id": "1604837080663617537",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133758694970298569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Natsukikawaii_ @Sakura_RinSaki @grok 我去還真是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨\n小黑暗 @moon_sakiki丨\ntg:SukuMurong丨\nVRC: 吸血喵絨絨丨\n家豬： @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 85,
+                "start": 70,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 115,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 92,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2133760988130488450",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4209,
+          "following_count": 160,
+          "like_count": 7514,
+          "listed_count": 11,
+          "media_count": 370,
+          "tweet_count": 6165
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-21T11:23:56.000Z",
+        "description": "友跨順，幾乎只有轉推跟留言，偶爾發瘋\n想認識的看看自介喵\n自介→https://t.co/hKxZ74cKRs\n\n♡/@Blockil4H",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 59,
+                "username": "Blockil4H"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "about-me.ac-for-personal.com",
+                "end": 55,
+                "expanded_url": "https://about-me.ac-for-personal.com/",
+                "start": 32,
+                "url": "https://t.co/hKxZ74cKRs"
+              }
+            ]
+          }
+        },
+        "id": "1373596163723567112",
+        "is_identity_verified": false,
+        "location": "from tw",
+        "most_recent_tweet_id": "2133759088005972136",
+        "name": "AC(Aqua Crew)あくあクルー",
+        "pinned_tweet_id": "2105122977385988247",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373596163723567112/1796795290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130540106285256704/ISb-EuUZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 106,
+          "like_count": 4418,
+          "listed_count": 2,
+          "media_count": 12,
+          "tweet_count": 567
+        },
+        "url": "",
+        "username": "AC_Aqua_Crew",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-19T13:52:40.000Z",
+        "description": "門檻🚪520丨提供陪聊 偶爾會發大尺度照片丨銀行轉帳請私訊我丨171cm/52kg丨重度憂鬱丨喜歡吃豆皮丨持證含糖🍥\n-\n可投餵夏希ᐡ ̳ᴗ ̫ ᴗ ̳ᐡ（綠界⬇️）\n使用綠界入門檻請告訴我你是誰\nhttps://t.co/yCcMwWvjNm\n\n@Sakura_RinSaki 老婆大人♥︎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 124,
+                "username": "Sakura_RinSaki"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/aPtD",
+                "end": 122,
+                "expanded_url": "http://a.ecpay.tw/aPtD",
+                "start": 99,
+                "url": "https://t.co/yCcMwWvjNm"
+              }
+            ]
+          }
+        },
+        "id": "1604837080663617537",
+        "is_identity_verified": false,
+        "location": "大宋 - 白帝城",
+        "most_recent_tweet_id": "2133758759277388155",
+        "name": "夏希.‎˖٭*",
+        "pinned_tweet_id": "2043719412763828694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604837080663617537/1796392402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128850058997325824/ZbWJLnfS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 996,
+          "following_count": 55,
+          "like_count": 3224,
+          "listed_count": 2,
+          "media_count": 83,
+          "tweet_count": 1369
+        },
+        "url": "",
+        "username": "Natsukikawaii_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133760999639433717",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9532394,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8488,
+          "media_count": 4162442,
+          "tweet_count": 158061607
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

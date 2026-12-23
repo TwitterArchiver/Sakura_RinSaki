@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2117821422630273318",
+    "created_at": "2026-11-05T01:19:22.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T02:19:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118151150570754481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2077698986593730560",
+          "start": 0,
+          "username": "omgnowihadfish"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118151150570754481",
+    "in_reply_to_user_id": "2077698986593730560",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117821422630273318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@omgnowihadfish 喵？咱的群呢！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2117821422630273318",
+        "created_at": "2026-11-05T01:19:22.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T02:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118151150570754481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2077698986593730560",
+              "start": 0,
+              "username": "omgnowihadfish"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118151150570754481",
+        "in_reply_to_user_id": "2077698986593730560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117821422630273318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@omgnowihadfish 喵？咱的群呢！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077698986593730560",
+        "conversation_id": "2117821422630273318",
+        "created_at": "2026-11-04T03:29:09.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:29:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117821422630273318"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117821422630273318",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1722,
+          "like_count": 54,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我發現長期待在一個充滿負面情緒的跨性別群裡面會加重憂鬱症\n所以我直接退了好吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2118151150570754481",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3183,
+          "following_count": 146,
+          "like_count": 7122,
+          "listed_count": 11,
+          "media_count": 333,
+          "tweet_count": 5678
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T10:17:42.000Z",
+        "description": "2009/12/24 台灣台中市\n🏳️‍⚧️ 16y\n我愛玩minecraft🥹",
+        "id": "2077698986593730560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118125901477298531",
+        "name": "黃瓜🍥",
+        "pinned_tweet_id": "2116066976930119829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077698986593730560/1786688780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078467275045457920/C8_xhhEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 636,
+          "like_count": 2164,
+          "listed_count": 0,
+          "media_count": 157,
+          "tweet_count": 493
+        },
+        "url": "",
+        "username": "omgnowihadfish",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

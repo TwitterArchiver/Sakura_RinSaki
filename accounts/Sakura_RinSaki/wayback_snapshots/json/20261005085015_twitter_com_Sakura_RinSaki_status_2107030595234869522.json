@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106729996316471296"
+      ],
+      "media_source_tweet_id": [
+        "2106730173538456000"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2107030595234869522",
+    "created_at": "2026-10-05T08:50:15.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:50:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107030595234869522"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1812538746870611968",
+          "start": 3,
+          "username": "Xea_vv"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UhZR4gyjYT",
+          "end": 53,
+          "expanded_url": "https://x.com/Xea_vv/status/2106730173538456000/photo/1",
+          "media_key": "3_2106729996316471296",
+          "start": 30,
+          "url": "https://t.co/UhZR4gyjYT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107030595234869522",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106729996316471296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106730173538456000",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xea_vv: なんで今日オレステだったの...？ https://t.co/UhZR4gyjYT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2106729996316471296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTybxQwacAAKOtA.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106729996316471296"
+          ],
+          "media_source_tweet_id": [
+            "2106730173538456000"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2107030595234869522",
+        "created_at": "2026-10-05T08:50:15.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:50:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107030595234869522"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1812538746870611968",
+              "start": 3,
+              "username": "Xea_vv"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UhZR4gyjYT",
+              "end": 53,
+              "expanded_url": "https://x.com/Xea_vv/status/2106730173538456000/photo/1",
+              "media_key": "3_2106729996316471296",
+              "start": 30,
+              "url": "https://t.co/UhZR4gyjYT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107030595234869522",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106729996316471296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106730173538456000",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xea_vv: なんで今日オレステだったの...？ https://t.co/UhZR4gyjYT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106729996316471296"
+          ]
+        },
+        "author_id": "1812538746870611968",
+        "conversation_id": "2106730173538456000",
+        "created_at": "2026-10-04T12:56:29.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106730173538456000"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UhZR4gyjYT",
+              "end": 41,
+              "expanded_url": "https://x.com/Xea_vv/status/2106730173538456000/photo/1",
+              "media_key": "3_2106729996316471296",
+              "start": 18,
+              "url": "https://t.co/UhZR4gyjYT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106730173538456000",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106729996316471296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 6577,
+          "like_count": 486,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "なんで今日オレステだったの...？ https://t.co/UhZR4gyjYT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2107030595234869522",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2914,
+          "following_count": 144,
+          "like_count": 6893,
+          "listed_count": 12,
+          "media_count": 314,
+          "tweet_count": 5523
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T17:24:59.000Z",
+        "description": "￤  歌ときぷとお前が好きです。 ￤ BOOTHshop https://t.co/VOhQyu8ocZ ￤",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "xeabooth.booth.pm",
+                "end": 52,
+                "expanded_url": "https://xeabooth.booth.pm/",
+                "start": 29,
+                "url": "https://t.co/VOhQyu8ocZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Xea_",
+                "end": 23,
+                "expanded_url": "https://lit.link/Xea_",
+                "start": 0,
+                "url": "https://t.co/YEQdeTp3iV"
+              }
+            ]
+          }
+        },
+        "id": "1812538746870611968",
+        "is_identity_verified": false,
+        "location": "全リンク先⇒",
+        "most_recent_tweet_id": "2106978694115795077",
+        "name": "セア",
+        "pinned_tweet_id": "1956961578932490600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812538746870611968/1769281212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969702763023224832/Fp6iSpcV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4817,
+          "following_count": 195,
+          "like_count": 5187,
+          "listed_count": 7,
+          "media_count": 341,
+          "tweet_count": 1666
+        },
+        "url": "https://t.co/YEQdeTp3iV",
+        "username": "Xea_vv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

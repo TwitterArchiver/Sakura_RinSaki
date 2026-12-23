@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2131973811671380461",
+    "created_at": "2026-12-14T13:31:35.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:31:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132468546206892539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "754731084693196800",
+          "start": 0,
+          "username": "jsp_ch102"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132468546206892539",
+    "in_reply_to_user_id": "754731084693196800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131973811671380461",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jsp_ch102 拉麵！；"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2131973745539792896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZK021bwAA6dMy.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2131973762451222528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZK111bsAA3DEF.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3060,
+        "media_key": "3_2131973778209161216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZK2wiawAA3K6x.jpg",
+        "width": 4080
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2131973796940914688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZK32UaoAA-eiQ.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2131973811671380461",
+        "created_at": "2026-12-14T13:31:35.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:31:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132468546206892539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "754731084693196800",
+              "start": 0,
+              "username": "jsp_ch102"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132468546206892539",
+        "in_reply_to_user_id": "754731084693196800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131973811671380461",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jsp_ch102 拉麵！；"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131973745539792896",
+            "3_2131973762451222528",
+            "3_2131973778209161216",
+            "3_2131973796940914688"
+          ]
+        },
+        "author_id": "754731084693196800",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131973811671380461",
+        "created_at": "2026-12-13T04:45:41.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T05:45:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131973811671380461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JVUrOhQvDt",
+              "end": 36,
+              "expanded_url": "https://x.com/jsp_ch102/status/2131973811671380461/photo/1",
+              "media_key": "3_2131973745539792896",
+              "start": 13,
+              "url": "https://t.co/JVUrOhQvDt"
+            },
+            {
+              "display_url": "pic.x.com/JVUrOhQvDt",
+              "end": 36,
+              "expanded_url": "https://x.com/jsp_ch102/status/2131973811671380461/photo/2",
+              "media_key": "3_2131973762451222528",
+              "start": 13,
+              "url": "https://t.co/JVUrOhQvDt"
+            },
+            {
+              "display_url": "pic.x.com/JVUrOhQvDt",
+              "end": 36,
+              "expanded_url": "https://x.com/jsp_ch102/status/2131973811671380461/photo/3",
+              "media_key": "3_2131973778209161216",
+              "start": 13,
+              "url": "https://t.co/JVUrOhQvDt"
+            },
+            {
+              "display_url": "pic.x.com/JVUrOhQvDt",
+              "end": 36,
+              "expanded_url": "https://x.com/jsp_ch102/status/2131973811671380461/photo/4",
+              "media_key": "3_2131973796940914688",
+              "start": 13,
+              "url": "https://t.co/JVUrOhQvDt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131973811671380461",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131973745539792896"
+          },
+          {
+            "media_key": "3_2131973762451222528"
+          },
+          {
+            "media_key": "3_2131973778209161216"
+          },
+          {
+            "media_key": "3_2131973796940914688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 121,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "📍らぁ〜めん京 祇園本店 https://t.co/JVUrOhQvDt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 南投 台中",
+        "most_recent_tweet_id": "2132468546206892539",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4218,
+          "following_count": 162,
+          "like_count": 7468,
+          "listed_count": 11,
+          "media_count": 369,
+          "tweet_count": 6099
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-17T17:34:47.000Z",
+        "description": "￤ 天 a.k.a. 羽鳥誠\n￤ ✦ ᴠʀᴄ：დTian~〞\n￤ ᴍᴜꜱɪᴄ / ᴅᴇʟɪᴄᴀᴄʏ / ᴊᴏᴜʀɴᴇʏ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/zh-tw/jspch102",
+                "end": 23,
+                "expanded_url": "https://lit.link/zh-tw/jspch102",
+                "start": 0,
+                "url": "https://t.co/kD1mRnFzDR"
+              }
+            ]
+          }
+        },
+        "id": "754731084693196800",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2132430257974346095",
+        "name": "羽鳥誠 დTian~〞",
+        "pinned_tweet_id": "1368164924271194117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/754731084693196800/1757568761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035998298801377280/e57iWS9H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1444,
+          "following_count": 5745,
+          "like_count": 102899,
+          "listed_count": 2,
+          "media_count": 2007,
+          "tweet_count": 10875
+        },
+        "url": "https://t.co/kD1mRnFzDR",
+        "username": "jsp_ch102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

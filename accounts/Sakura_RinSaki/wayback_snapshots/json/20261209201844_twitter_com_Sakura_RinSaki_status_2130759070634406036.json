@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130687123363860480"
+      ],
+      "media_source_tweet_id": [
+        "2130687161146216821"
+      ]
+    },
+    "author_id": "1898849785559580672",
+    "conversation_id": "2130759070634406036",
+    "created_at": "2026-12-09T20:18:44.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:18:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130759070634406036"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 15,
+          "tag": "DrunkenGoddessReflux"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1510252940283555842",
+          "start": 3,
+          "username": "_lemonail"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KOm2ZdDhpG",
+          "end": 60,
+          "expanded_url": "https://x.com/_lemonail/status/2130687161146216821/photo/1",
+          "media_key": "3_2130687123363860480",
+          "start": 37,
+          "url": "https://t.co/KOm2ZdDhpG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130759070634406036",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2130687123363860480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 194
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130687161146216821",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_lemonail: #DrunkenGoddessReflux https://t.co/KOm2ZdDhpG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1640,
+        "media_key": "3_2130687123363860480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZG4pluaEAAALQu.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130687123363860480"
+          ],
+          "media_source_tweet_id": [
+            "2130687161146216821"
+          ]
+        },
+        "author_id": "1898849785559580672",
+        "conversation_id": "2130759070634406036",
+        "created_at": "2026-12-09T20:18:44.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:18:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130759070634406036"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 15,
+              "tag": "DrunkenGoddessReflux"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1510252940283555842",
+              "start": 3,
+              "username": "_lemonail"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KOm2ZdDhpG",
+              "end": 60,
+              "expanded_url": "https://x.com/_lemonail/status/2130687161146216821/photo/1",
+              "media_key": "3_2130687123363860480",
+              "start": 37,
+              "url": "https://t.co/KOm2ZdDhpG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130759070634406036",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130687123363860480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 194
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130687161146216821",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_lemonail: #DrunkenGoddessReflux https://t.co/KOm2ZdDhpG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130687123363860480"
+          ]
+        },
+        "author_id": "1510252940283555842",
+        "conversation_id": "2130687161146216821",
+        "created_at": "2026-12-09T15:33:00.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T16:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130687161146216821"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 0,
+              "tag": "DrunkenGoddessReflux"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KOm2ZdDhpG",
+              "end": 45,
+              "expanded_url": "https://x.com/_lemonail/status/2130687161146216821/photo/1",
+              "media_key": "3_2130687123363860480",
+              "start": 22,
+              "url": "https://t.co/KOm2ZdDhpG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130687161146216821",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130687123363860480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 190,
+          "impression_count": 10002,
+          "like_count": 1565,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 194
+        },
+        "reply_settings": "everyone",
+        "text": "#DrunkenGoddessReflux https://t.co/KOm2ZdDhpG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨百合丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 119,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 96,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2130759070634406036",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4103,
+          "following_count": 159,
+          "like_count": 7402,
+          "listed_count": 11,
+          "media_count": 366,
+          "tweet_count": 6044
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-02T13:49:06.000Z",
+        "description": "什么都可能画。交流会用翻译器。喜欢半夜画🔞｜📕右｜🚫：无授权转载、商业用途、AI学习",
+        "id": "1510252940283555842",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130687161146216821",
+        "name": "え?",
+        "pinned_tweet_id": "2116941851597132232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510252940283555842/1783497738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089800836255989760/gAD3LyZ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23705,
+          "following_count": 46,
+          "like_count": 1596,
+          "listed_count": 49,
+          "media_count": 483,
+          "tweet_count": 1301
+        },
+        "url": "",
+        "username": "_lemonail",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

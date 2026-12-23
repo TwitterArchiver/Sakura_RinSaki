@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2106938472481403020",
+    "created_at": "2026-10-05T08:39:52.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:39:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107027984200958132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "4807006112",
+          "start": 0,
+          "username": "cats00066"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107027984200958132",
+    "in_reply_to_user_id": "4807006112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106938472481403020",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cats00066 邪惡狐狸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2998,
+        "media_key": "3_2106938463564271616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1ZXpxbEAAG5Ot.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2106938472481403020",
+        "created_at": "2026-10-05T08:39:52.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107027984200958132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4807006112",
+              "start": 0,
+              "username": "cats00066"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107027984200958132",
+        "in_reply_to_user_id": "4807006112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106938472481403020",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cats00066 邪惡狐狸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106938463564271616"
+          ]
+        },
+        "author_id": "4807006112",
+        "conversation_id": "2106938472481403020",
+        "created_at": "2026-10-05T02:44:11.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T03:44:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106938472481403020"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c3FxSKHV5e",
+              "end": 49,
+              "expanded_url": "https://x.com/cats00066/status/2106938472481403020/photo/1",
+              "media_key": "3_2106938463564271616",
+              "start": 26,
+              "url": "https://t.co/c3FxSKHV5e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106938472481403020",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106938463564271616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 943,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一日一句一名言\n天涯何處無大屌，\n何必單戀鑫鑫腸。 https://t.co/c3FxSKHV5e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2107027984200958132",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2913,
+          "following_count": 144,
+          "like_count": 6884,
+          "listed_count": 12,
+          "media_count": 314,
+          "tweet_count": 5523
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-24T09:45:38.000Z",
+        "description": "歡迎來到千鶴姊姊的推特www 姊姊的資料？嗯身高169體重6X年齡23Y身材當然是算姣好的呀～～但請勿推倒！ 喜歡煮飯跟耍廢www職業社畜設計師/建模人員/動畫設計師/模型設計人員/妥妥的社會畜生。福瑞控與母湯帳號請置於後方出口處詢問工作人員！",
+        "id": "4807006112",
+        "is_identity_verified": false,
+        "location": "Changhua County, Taiwan",
+        "most_recent_tweet_id": "2106996353117413525",
+        "name": "鶴見 千鶴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4807006112/1696337357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1730038878931963904/KTdlrSgv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1812,
+          "following_count": 53,
+          "like_count": 277,
+          "listed_count": 3,
+          "media_count": 66,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "cats00066",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

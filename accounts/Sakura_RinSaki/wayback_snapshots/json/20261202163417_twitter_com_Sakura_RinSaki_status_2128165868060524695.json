@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2127584251248058572",
+    "created_at": "2026-12-02T16:34:17.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:34:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128165868060524695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128165868060524695",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127584251248058572",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 對不起喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1095,
+        "media_key": "3_2127584243828326400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaymOsbAAABwtN.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1394,
+        "media_key": "3_2127584243832520705",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaymOtbAAEJ_xo.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2127584251248058572",
+        "created_at": "2026-12-02T16:34:17.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:34:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128165868060524695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128165868060524695",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127584251248058572",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 對不起喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127584243828326400",
+            "3_2127584243832520705"
+          ]
+        },
+        "author_id": "2110026710116950016",
+        "conversation_id": "2127584251248058572",
+        "created_at": "2026-12-01T02:03:08.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:03:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127584251248058572"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OyXgOXtjlT",
+              "end": 60,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2127584251248058572/photo/1",
+              "media_key": "3_2127584243828326400",
+              "start": 37,
+              "url": "https://t.co/OyXgOXtjlT"
+            },
+            {
+              "display_url": "pic.x.com/OyXgOXtjlT",
+              "end": 60,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2127584251248058572/photo/2",
+              "media_key": "3_2127584243832520705",
+              "start": 37,
+              "url": "https://t.co/OyXgOXtjlT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127584251248058572",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127584243828326400"
+          },
+          {
+            "media_key": "3_2127584243832520705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6757,
+          "like_count": 81,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "记住不是你吃药了就是跨性别，如果你认为你吃药了就是跨性别那么你就属于这种 https://t.co/OyXgOXtjlT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_\n\n投喂絨絨 https://t.co/vfEnYMg463",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.ecpay.tw/eZV1",
+                "end": 116,
+                "expanded_url": "https://a.ecpay.tw/eZV1",
+                "start": 93,
+                "url": "https://t.co/vfEnYMg463"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2128165868060524695",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121718062907031552/MR5NzfUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4018,
+          "following_count": 153,
+          "like_count": 7263,
+          "listed_count": 11,
+          "media_count": 359,
+          "tweet_count": 5928
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02｜学会独立理性思考，方可站稳阵脚｜永不翻车｜小窝https://t.co/VxHPvZ8ejK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kook.vip/QrcfBP",
+                "end": 105,
+                "expanded_url": "https://kook.vip/QrcfBP",
+                "start": 82,
+                "url": "https://t.co/VxHPvZ8ejK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/transsubmit1",
+                "end": 23,
+                "expanded_url": "https://t.me/transsubmit1",
+                "start": 0,
+                "url": "https://t.co/bkD2tqcuoz"
+              }
+            ]
+          }
+        },
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "location": "tg投稿频道",
+        "most_recent_tweet_id": "2128111603291922545",
+        "name": "Emo🍼🥛喵_（五星评论家",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1796202175",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1069,
+          "following_count": 624,
+          "like_count": 23,
+          "listed_count": 3,
+          "media_count": 91,
+          "tweet_count": 835
+        },
+        "url": "https://t.co/bkD2tqcuoz",
+        "username": "Emovooooo9178",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

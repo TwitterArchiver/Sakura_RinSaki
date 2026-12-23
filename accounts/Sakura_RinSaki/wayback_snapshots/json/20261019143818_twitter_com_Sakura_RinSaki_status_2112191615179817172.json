@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2112159624212152490",
+    "created_at": "2026-10-19T14:38:18.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:38:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112191615179817172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2107101597918781440",
+          "start": 0,
+          "username": "hsinnn_n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112191615179817172",
+    "in_reply_to_user_id": "2107101597918781440",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112159624212152490",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hsinnn_n （摸摸..."
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112159624212152490].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112159624212152490",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112159624212152490"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2112159624212152490",
+        "created_at": "2026-10-19T14:38:18.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:38:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112191615179817172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2107101597918781440",
+              "start": 0,
+              "username": "hsinnn_n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112191615179817172",
+        "in_reply_to_user_id": "2107101597918781440",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112159624212152490",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsinnn_n （摸摸..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2112191615179817172",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3190,
+          "following_count": 150,
+          "like_count": 7086,
+          "listed_count": 11,
+          "media_count": 325,
+          "tweet_count": 5612
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T13:41:34.000Z",
+        "description": "地雷系 ୨ ᰔᩚ 水手服 ۶ৎ⋆⑅˚ 雙馬尾 ૮ ˶´ ᵕˋ ˶ა♡\n不玩交友軟體 只有這個推特跟thread\n絕不會私訊你...不要被冒用的騙\n一隻可愛的鹿鹿 被稱為好運小鹿\n靠賣萌過生活的\n創推特是怕再被meta判定為兒童꒦ິ^꒦ິ",
+        "id": "2107101597918781440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112152955420041460",
+        "name": "欣かの",
+        "pinned_tweet_id": "2112151226930417787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107101597918781440/1791212764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107104248215519232/oU4WGurA_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 991,
+          "following_count": 5,
+          "like_count": 210,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "hsinnn_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2111418123987681357",
+    "created_at": "2026-10-17T11:29:07.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:29:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111419232340824446"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2107101597918781440",
+          "start": 0,
+          "username": "hsinnn_n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111419232340824446",
+    "in_reply_to_user_id": "2107101597918781440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111418123987681357",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hsinnn_n 很快會1000的！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2111418123987681357",
+        "created_at": "2026-10-17T11:29:07.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:29:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111419232340824446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2107101597918781440",
+              "start": 0,
+              "username": "hsinnn_n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111419232340824446",
+        "in_reply_to_user_id": "2107101597918781440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111418123987681357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsinnn_n 很快會1000的！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107101597918781440",
+        "conversation_id": "2111418123987681357",
+        "created_at": "2026-10-17T11:24:43.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:24:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111418123987681357"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111418123987681357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "目前過了12天 還沒破1000😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2111419232340824446",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3139,
+          "following_count": 148,
+          "like_count": 7082,
+          "listed_count": 12,
+          "media_count": 323,
+          "tweet_count": 5592
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T13:41:34.000Z",
+        "description": "地雷系 ୨ ᰔᩚ 水手服 ۶ৎ⋆⑅˚ 雙馬尾 ૮ ˶´ ᵕˋ ˶ა♡\n一隻可愛的鹿鹿 被稱為好運小鹿\n靠賣萌過生活的\n不玩交友軟體 只有這個推特跟thread\n創推特是怕再被meta判定為兒童꒦ິ^꒦ິ",
+        "id": "2107101597918781440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111418123987681357",
+        "name": "鹿乃かの",
+        "pinned_tweet_id": "2107339437445415167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107101597918781440/1791212764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107104248215519232/oU4WGurA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 881,
+          "following_count": 5,
+          "like_count": 165,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "hsinnn_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

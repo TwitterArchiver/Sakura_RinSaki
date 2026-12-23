@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1898849785559580672",
+    "conversation_id": "2112061149076398322",
+    "created_at": "2026-10-19T07:45:49.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:45:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112087810819957138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1871461289060601856",
+          "start": 0,
+          "username": "schmeler90268"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112087810819957138",
+    "in_reply_to_user_id": "1871461289060601856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112061149076398322",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@schmeler90268 盜圖！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2112061145934893056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-MbAtakAAvKHV.jpg",
+        "width": 972
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898849785559580672",
+        "conversation_id": "2112061149076398322",
+        "created_at": "2026-10-19T07:45:49.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112087810819957138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1871461289060601856",
+              "start": 0,
+              "username": "schmeler90268"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112087810819957138",
+        "in_reply_to_user_id": "1871461289060601856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112061149076398322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@schmeler90268 盜圖！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112061145934893056"
+          ]
+        },
+        "author_id": "1871461289060601856",
+        "conversation_id": "2112061149076398322",
+        "created_at": "2026-10-19T05:59:52.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:59:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112061149076398322"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tJVhAJWZy9",
+              "end": 40,
+              "expanded_url": "https://x.com/schmeler90268/status/2112061149076398322/photo/1",
+              "media_key": "3_2112061145934893056",
+              "start": 17,
+              "url": "https://t.co/tJVhAJWZy9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112061149076398322",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112061145934893056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 612,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "感覺沒有人會喜歡眼鏡ver... https://t.co/tJVhAJWZy9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T21:34:13.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Kaohsiung, Kaohsiung, Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  120.31333,
+                  22.61626
+                ],
+                "type": "Point"
+              },
+              "locality": "Kaohsiung",
+              "region": "Kaohsiung"
+            }
+          ]
+        },
+        "description": "夏凜咲丨hrt 26.02.10丨不可愛的負面帳號@moon_sakiki丨tg:SukuMurong丨VRC: 吸血喵絨絨丨愛睡覺的小雜魚 @Natsukikawaii_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "moon_sakiki"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "Natsukikawaii_"
+              }
+            ]
+          }
+        },
+        "id": "1898849785559580672",
+        "is_identity_verified": false,
+        "location": "台灣 高雄",
+        "most_recent_tweet_id": "2112087810819957138",
+        "name": "吸血喵絨絨🍥",
+        "pinned_tweet_id": "2030916103590027424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898849785559580672/1778285894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076158137607045120/Zt8KTtCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3190,
+          "following_count": 150,
+          "like_count": 7097,
+          "listed_count": 11,
+          "media_count": 325,
+          "tweet_count": 5611
+        },
+        "url": "",
+        "username": "Sakura_RinSaki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-24T07:42:05.000Z",
+        "description": "地雷系9水手服e*m°雙馬尾C心一隻可愛的鹿鹿被稱為好運小鹿靠賣萌過生活的不玩交友軟體只有這個推特跟thread創推特是怕再被meta判定為兒童T^T",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xeary.com",
+                "end": 23,
+                "expanded_url": "http://xeary.com",
+                "start": 0,
+                "url": "https://t.co/kIHwd1Seky"
+              }
+            ]
+          }
+        },
+        "id": "1871461289060601856",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2112061149076398322",
+        "name": "鹿乃かの",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871461289060601856/1792235224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111413683629019136/msEBO1IF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 251,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 3
+        },
+        "url": "https://t.co/kIHwd1Seky",
+        "username": "schmeler90268",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
